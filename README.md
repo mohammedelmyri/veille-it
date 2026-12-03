@@ -1,10 +1,46 @@
 # Veille IT quotidienne
 
-Actualités IT, cybersécurité, IA et cloud, regroupées chaque jour à 6h00 (heure de Casablanca).
+Revue de presse IT quotidienne pensée pour les responsables des systèmes d'information (RSI), les équipes infrastructure et les équipes sécurité : l'essentiel de l'actualité cybersécurité, IA, cloud et marché IT, triée par thème et lisible en cinq minutes.
 
-**Édition du jour : [jeudi 3 décembre 2026](2026/12/2026-12-03.md)**
+**Édition du jour : [jeudi 3 décembre 2026](2026/12/2026-12-03.md)** · 139 articles de 8 sources · 8 alertes CERT-FR
 
-## Éditions
+## Pourquoi cette veille
+
+Suivre une dizaine de sites chaque matin prend du temps, et les informations importantes (une faille exploitée, une alerte CERT-FR, un changement chez un éditeur) se perdent dans le flux. Cette veille regroupe chaque jour les sources de référence en un seul document, avec un résumé en français pour chaque article et un lien vers la source d'origine.
+
+## La méthode
+
+1. **Collecte** : chaque jour à 6h00 (heure de Casablanca), les flux RSS et pages d'actualité des sources ci-dessous sont relevés. Seuls les articles des 3 derniers jours sont conservés, et les contenus sponsorisés sont écartés.
+2. **Résumé** : chaque article reçoit un résumé de une à deux phrases en français. Le lien pointe toujours vers l'article original, qui fait foi.
+3. **Classement** : chaque article est rangé dans une rubrique unique.
+4. **Publication** : l'édition du jour est publiée dans ce dépôt, un fichier Markdown par jour.
+
+## Les rubriques
+
+| Rubrique | Contenu | Aujourd'hui |
+|---|---|---|
+| Cybersécurité | failles, attaques, fuites de données, identité | 73 |
+| IA et données | modèles, agents, usages de l'IA en entreprise | 21 |
+| Cloud et infrastructure | cloud, datacenters, matériel, systèmes, réseaux | 12 |
+| Business et marché | levées de fonds, rachats, marché, régulation | 19 |
+| Produits et tech | logiciels, produits, grand public | 14 |
+
+## Les sources
+
+- **Alertes officielles** : [CERT-FR](https://cert.cyber.gouv.fr/alerte/) (ANSSI)
+- **Presse IT francophone** : [Le Monde Informatique](https://www.lemondeinformatique.fr/), [LeMagIT](https://www.lemagit.fr/), [Silicon.fr](https://www.silicon.fr/), [IT-Connect](https://www.it-connect.fr/)
+- **Cybersécurité internationale** : [BleepingComputer](https://www.bleepingcomputer.com/), [The Hacker News](https://thehackernews.com/), [SecurityWeek](https://www.securityweek.com/)
+- **Tech et marché** : [TechCrunch](https://techcrunch.com/)
+
+## Organisation du dépôt
+
+Chaque édition est un fichier Markdown classé par année et par mois : `AAAA/MM/AAAA-MM-JJ.md`.
+
+## Éditions précédentes
 
 - [2026-12-03](2026/12/2026-12-03.md)
 - [2026-12-02](2026/12/2026-12-02.md)
+
+---
+
+Les résumés sont fournis à titre informatif : référez-vous toujours à l'article d'origine et aux avis des éditeurs avant toute action sur votre système d'information.
