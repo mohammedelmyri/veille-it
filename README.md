@@ -2,7 +2,7 @@
 
 Revue de presse IT quotidienne pensée pour les responsables des systèmes d'information (RSI), les équipes infrastructure et les équipes sécurité : l'essentiel de l'actualité cybersécurité, IA, cloud et marché IT, triée par thème et lisible en cinq minutes.
 
-**Édition du jour : [vendredi 4 décembre 2026](2026/12/2026-12-04.md)** · 182 articles de 8 sources · 8 alertes CERT-FR
+**Édition du jour : [samedi 5 décembre 2026](2026/12/2026-12-05.md)** · 179 articles de 8 sources · 8 alertes CERT-FR
 
 ## Pourquoi cette veille
 
@@ -19,11 +19,11 @@ Suivre une dizaine de sites chaque matin prend du temps, et les informations imp
 
 | Rubrique | Contenu | Aujourd'hui |
 |---|---|---|
-| Cybersécurité | failles, attaques, fuites de données, identité | 91 |
-| IA et données | modèles, agents, usages de l'IA en entreprise | 28 |
-| Cloud et infrastructure | cloud, datacenters, matériel, systèmes, réseaux | 14 |
-| Business et marché | levées de fonds, rachats, marché, régulation | 31 |
-| Produits et tech | logiciels, produits, grand public | 18 |
+| Cybersécurité | failles, attaques, fuites de données, identité | 78 |
+| IA et données | modèles, agents, usages de l'IA en entreprise | 27 |
+| Cloud et infrastructure | cloud, datacenters, matériel, systèmes, réseaux | 17 |
+| Business et marché | levées de fonds, rachats, marché, régulation | 38 |
+| Produits et tech | logiciels, produits, grand public | 19 |
 
 ## Les sources
 
@@ -38,6 +38,7 @@ Chaque édition est un fichier Markdown classé par année et par mois : `AAAA/M
 
 ## Éditions précédentes
 
+- [2026-12-05](2026/12/2026-12-05.md)
 - [2026-12-04](2026/12/2026-12-04.md)
 - [2026-12-03](2026/12/2026-12-03.md)
 - [2026-12-02](2026/12/2026-12-02.md)
