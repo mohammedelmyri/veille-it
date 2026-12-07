@@ -1,0 +1,8 @@
+// Publication du site statique sur Cloudflare Workers (dossier site/), à chaque push sur main.
+{
+  "name": "veille-it-maroc",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site"
+  }
+}

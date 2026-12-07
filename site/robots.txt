@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://fastidious-stardust-4e7365.netlify.app/sitemap.xml
+Sitemap: https://veille-it-maroc.veilleitmaroc.workers.dev/sitemap.xml
