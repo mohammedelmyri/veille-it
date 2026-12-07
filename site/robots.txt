@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://veille-it-maroc.veilleitmaroc.workers.dev/sitemap.xml
+Sitemap: https://veilleitmaroc.veilleitmaroc.workers.dev/sitemap.xml
