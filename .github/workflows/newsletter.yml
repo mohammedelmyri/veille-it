@@ -1,0 +1,29 @@
+name: newsletter
+# Envoie « Le brief du matin » à 8h00 (heure de Casablanca) via Brevo.
+# L'envoi programmé ne part que si la variable NEWSLETTER_ENABLED vaut "true".
+on:
+  schedule:
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = envoi de test à BREVO_TEST_EMAIL ; send = envoi à toute la liste"
+        default: test
+        type: choice
+        options: [test, send]
+permissions:
+  contents: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch' || vars.NEWSLETTER_ENABLED == 'true'
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/newsletter/send.py
+        env:
+          MODE: ${{ github.event_name == 'schedule' && 'send' || inputs.mode }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_LIST_ID: ${{ vars.BREVO_LIST_ID }}
+          BREVO_SENDER_EMAIL: ${{ vars.BREVO_SENDER_EMAIL }}
+          BREVO_SENDER_NAME: ${{ vars.BREVO_SENDER_NAME }}
+          BREVO_TEST_EMAIL: ${{ vars.BREVO_TEST_EMAIL }}
