@@ -150,7 +150,7 @@ dialog::backdrop{background:rgba(16,25,30,.55)}
 
 /* v3 additions */
 .why{margin:12px 0 0;padding:10px 14px;background:var(--panel);border:1px solid var(--rule);border-radius:4px;font-size:15px;line-height:1.5}
-.why b{display:block;font:700 11px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:2px}
+.why b,.why dt{display:block;font:700 11px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:2px}
 .ess .why{font-size:14px;padding:8px 12px}
 .orig{font-size:13px;color:var(--mute);margin:-8px 0 16px;font-style:italic}
 a.open{text-decoration:none;color:inherit}
@@ -183,3 +183,6 @@ a.open{text-decoration:none;color:inherit}
 .vis .tagc{display:none}
 
 .vis .credit{position:absolute;right:8px;bottom:8px;font:500 10px/1 "IBM Plex Mono",monospace;background:rgba(16,25,30,.75);color:#f2f5f7;padding:4px 6px;border-radius:2px}
+
+dl.why dd{margin:0 0 8px}dl.why dd:last-child{margin-bottom:0}dl.why dt:not(:first-child){color:var(--slate)}
+.wh{font:700 11px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:16px 0 -10px}
