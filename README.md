@@ -1,4 +1,4 @@
-# Veille IT quotidienne
+# Veille IT Maroc
 
 Revue de presse IT quotidienne pensée pour les responsables des systèmes d'information (RSI), les équipes infrastructure et les équipes sécurité : l'essentiel de l'actualité cybersécurité, IA, cloud et marché IT, triée par thème et lisible en cinq minutes.
 
