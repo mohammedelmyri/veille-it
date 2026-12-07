@@ -4,8 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Veille IT Maroc</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#d0110a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: un quotidien de veille pour un RSI, sobre, dense, lisible en cinq minutes
    IDEA: la page leader d'un hebdomadaire, réduite à l'édition du matin
@@ -13,9 +16,9 @@
    COLOUR and TYPE: blanc, encre #121212, rouge #e3120b pour l'alerte, ardoise #2e6f8e ; Source Serif 4 + Inter
    LAYOUT: onglet rouge, titre pleine largeur, panneaux séparés par des filets, rubriques en colonnes */
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#5a6066,#a3b0b8);
---red:light-dark(#e3120b,#ff5a4e);--slate:light-dark(#2e6f8e,#7fb6d1);--panel:light-dark(#e3ecf0,#18262e);
---rule:light-dark(#d4d8db,#2a3a43);--chip:light-dark(#f2f5f7,#1c2b33)}
+--bg:light-dark(#f5f1ea,#10191e);--ink:light-dark(#10191e,#f2f5f7);--mute:light-dark(#5a6066,#a3b0b8);
+--red:light-dark(#d0110a,#ff5a4e);--slate:light-dark(#2e6f8e,#7fb6d1);--panel:light-dark(#ffffff,#18262e);
+--rule:light-dark(#ddd6ca,#2a3a43);--chip:light-dark(#ece6db,#1c2b33)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -68,11 +71,26 @@ label.tg input{min-height:0;width:18px;height:18px;accent-color:var(--red)}
 footer{color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
 @media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:8em minmax(0,1fr) 2em}}
 @media(prefers-reduced-motion:no-preference){.bar i{transition:width .5s ease}}
+
+.brandbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;padding-bottom:16px;border-bottom:1px solid var(--rule)}
+.logo{height:56px;width:auto;display:block}
+.brandbar .tagline{margin:0;color:var(--mute);font-size:14px}
+.edition{margin:0 0 4px;font:500 13px/1.4 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.edition b{color:var(--red);font-weight:500}
+.kicker{text-transform:uppercase;letter-spacing:.1em;font-size:12.5px;font-weight:700}
+.ref,.meta .src{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:500;letter-spacing:.02em}
+.meta .src{text-transform:uppercase;font-size:12px}
+.top,.sec{border-top:3px double var(--ink)}
+.nl{background:light-dark(#10191e,#070c0f);color:#f2f5f7;border-block:1px solid light-dark(#10191e,#2a3a43)}
+.nl h2{color:#f2f5f7}.nl p{color:#a3b0b8;margin:6px 0 0;max-width:62ch}
+.nl .k{margin:0 0 4px;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.08em;color:#e8a317;text-transform:uppercase}
+@media(max-width:760px){.logo{height:44px}}
 </style>
 </head>
 <body>
 <div class="band"><div class="wrap">
-  <span class="tab">Veille IT Maroc</span>
+  <div class="brandbar"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 72" role="img" aria-label="Veille IT Maroc"><mask id="m1"><rect x="5" y="5" width="62" height="62" fill="#fff"/><circle cx="36" cy="36" r="12.00" fill="#000"/></mask><g mask="url(#m1)" style="fill:var(--red)"><polygon points="14.79,14.79 57.21,14.79 57.21,57.21 14.79,57.21"/><polygon points="36.00,6.00 66.00,36.00 36.00,66.00 6.00,36.00"/></g><circle cx="36" cy="36" r="5.40" style="fill:var(--red)"/><path style="fill:var(--ink)" d="M95.78 38.15 86.43 12.76H91.94L99.08 34.12H98.97L100.41 28.46L105.69 12.76H108.35L99.46 38.15ZM84.49 14.97V12.76H96.38V15.01L91.33 15.27H89.24ZM101.51 15.01V12.76H110.48V14.97L106.61 15.27H105.62ZM119.14 38.53Q116.22 38.53 114.05 37.35Q111.89 36.17 110.73 34.01Q109.57 31.84 109.57 28.80Q109.57 25.76 110.77 23.48Q111.96 21.20 114.09 19.95Q116.22 18.69 118.92 18.69Q121.35 18.69 123.15 19.64Q124.96 20.59 125.95 22.32Q126.94 24.05 126.94 26.41Q126.94 27.17 126.86 27.79Q126.78 28.42 126.67 28.91H112.49V27.01H121.24Q121.99 26.71 122.24 26.20Q122.49 25.68 122.49 24.85Q122.49 23.52 122.05 22.61Q121.61 21.69 120.82 21.22Q120.02 20.74 118.88 20.74Q117.63 20.74 116.64 21.50Q115.65 22.26 115.06 23.90Q114.47 25.53 114.47 28.23Q114.47 30.59 115.25 32.18Q116.03 33.78 117.38 34.59Q118.73 35.41 120.47 35.41Q122.34 35.41 123.57 34.76Q124.81 34.12 125.76 33.02L127.13 34.12Q126.33 35.41 125.24 36.42Q124.16 37.43 122.68 37.98Q121.20 38.53 119.14 38.53ZM129.94 38.0V35.98L134.00 35.60H136.02L140.05 35.98V38.0ZM132.60 38.0Q132.60 36.86 132.62 35.45Q132.64 34.04 132.64 32.56Q132.64 31.08 132.64 29.83V27.85Q132.64 26.48 132.64 25.34Q132.64 24.20 132.60 23.02L129.71 22.83V21.01L136.25 18.92L137.46 19.11L137.42 24.09V29.83Q137.42 31.08 137.42 32.56Q137.42 34.04 137.44 35.45Q137.46 36.86 137.46 38.0ZM134.92 15.65Q133.70 15.65 132.84 14.83Q131.99 14.02 131.99 12.84Q131.99 11.62 132.84 10.83Q133.70 10.03 134.92 10.03Q136.17 10.03 137.01 10.83Q137.84 11.62 137.84 12.84Q137.84 14.02 137.01 14.83Q136.17 15.65 134.92 15.65ZM142.55 38.0V35.98L146.7 35.60H148.67L152.89 35.98V38.0ZM145.29 38.0Q145.29 36.63 145.31 35.26Q145.33 33.89 145.33 32.52Q145.33 31.16 145.33 29.83V13.98L142.36 13.41V11.70L148.98 10.29L150.15 10.48L150.08 15.50V29.83Q150.08 31.16 150.10 32.52Q150.12 33.89 150.12 35.26Q150.12 36.63 150.15 38.0ZM155.36 38.0V35.98L159.50 35.60H161.48L165.70 35.98V38.0ZM158.10 38.0Q158.10 36.63 158.11 35.26Q158.13 33.89 158.13 32.52Q158.13 31.16 158.13 29.83V13.98L155.17 13.41V11.70L161.78 10.29L162.96 10.48L162.88 15.50V29.83Q162.88 31.16 162.90 32.52Q162.92 33.89 162.92 35.26Q162.92 36.63 162.96 38.0ZM178.05 38.53Q175.12 38.53 172.95 37.35Q170.79 36.17 169.63 34.01Q168.47 31.84 168.47 28.80Q168.47 25.76 169.67 23.48Q170.86 21.20 172.99 19.95Q175.12 18.69 177.82 18.69Q180.25 18.69 182.05 19.64Q183.86 20.59 184.85 22.32Q185.84 24.05 185.84 26.41Q185.84 27.17 185.76 27.79Q185.68 28.42 185.57 28.91H171.40V27.01H180.14Q180.90 26.71 181.14 26.20Q181.39 25.68 181.39 24.85Q181.39 23.52 180.95 22.61Q180.52 21.69 179.72 21.22Q178.92 20.74 177.78 20.74Q176.53 20.74 175.54 21.50Q174.55 22.26 173.96 23.90Q173.37 25.53 173.37 28.23Q173.37 30.59 174.15 32.18Q174.93 33.78 176.28 34.59Q177.63 35.41 179.38 35.41Q181.24 35.41 182.47 34.76Q183.71 34.12 184.66 33.02L186.03 34.12Q185.23 35.41 184.14 36.42Q183.06 37.43 181.58 37.98Q180.10 38.53 178.05 38.53ZM197.43 38.0V35.79L202.56 35.49H204.34L209.47 35.79V38.0ZM200.81 38.0Q200.85 36.06 200.85 34.14Q200.85 32.22 200.85 30.26Q200.85 28.31 200.85 26.37V24.39Q200.85 22.45 200.85 20.52Q200.85 18.58 200.85 16.64Q200.85 14.70 200.81 12.76H206.09Q206.05 14.66 206.03 16.60Q206.01 18.54 206.01 20.48Q206.01 22.42 206.01 24.39V26.33Q206.01 28.27 206.01 30.22Q206.01 32.18 206.03 34.12Q206.05 36.06 206.09 38.0ZM197.43 14.97V12.76H209.47V14.97L204.34 15.27H202.56ZM216.73 38.0V35.79L222.16 35.49H224.06L229.61 35.79V38.0ZM220.53 38.0Q220.57 36.06 220.57 34.14Q220.57 32.22 220.57 30.26Q220.57 28.31 220.57 26.37V24.39Q220.57 22.45 220.57 20.52Q220.57 18.58 220.57 16.64Q220.57 14.70 220.53 12.76H225.81Q225.77 14.66 225.75 16.60Q225.74 18.54 225.74 20.48Q225.74 22.42 225.74 24.39V26.33Q225.74 28.27 225.74 30.22Q225.74 32.18 225.75 34.12Q225.77 36.06 225.81 38.0ZM211.64 19.91 211.87 12.76H234.44L234.67 19.91H232.01L230.71 13.26L232.73 15.04H213.58L215.59 13.26L214.30 19.91Z"/><path style="fill:var(--red)" d="M86.42 61.0V50.81H89.62L91.27 55.49Q91.37 55.81 91.51 56.33Q91.64 56.85 91.78 57.45Q91.91 58.06 92.03 58.62Q92.15 59.19 92.23 59.61H91.83Q91.90 59.20 92.02 58.63Q92.14 58.07 92.28 57.47Q92.41 56.87 92.55 56.34Q92.68 55.81 92.78 55.49L94.41 50.81H97.62V61.0H95.52V56.20Q95.52 55.86 95.53 55.36Q95.54 54.86 95.56 54.29Q95.58 53.71 95.59 53.12Q95.61 52.54 95.61 52.02H95.74Q95.61 52.59 95.45 53.19Q95.30 53.80 95.14 54.36Q94.98 54.93 94.83 55.41Q94.69 55.88 94.59 56.20L92.90 61.0H91.14L89.43 56.20Q89.32 55.88 89.18 55.41Q89.04 54.95 88.88 54.38Q88.71 53.81 88.55 53.21Q88.39 52.60 88.24 52.02H88.40Q88.41 52.51 88.42 53.09Q88.43 53.67 88.45 54.26Q88.47 54.84 88.48 55.35Q88.49 55.85 88.49 56.20V61.0ZM103.07 61.0 106.55 50.81H109.29L112.86 61.0H110.54L108.90 56.08Q108.61 55.13 108.31 54.00Q108.00 52.87 107.67 51.53H108.12Q107.80 52.87 107.51 54.01Q107.23 55.15 106.95 56.08L105.38 61.0ZM105.25 58.63V57.00H110.68V58.63ZM118.31 61.0V50.81H122.28Q123.45 50.81 124.26 51.22Q125.07 51.63 125.50 52.37Q125.93 53.12 125.93 54.12Q125.93 55.13 125.49 55.86Q125.06 56.59 124.24 56.97Q123.41 57.36 122.24 57.36H119.54V55.67H121.90Q122.54 55.67 122.95 55.50Q123.36 55.32 123.57 54.98Q123.77 54.63 123.77 54.12Q123.77 53.61 123.57 53.25Q123.36 52.90 122.95 52.72Q122.54 52.53 121.9 52.53H120.40V61.0ZM123.98 61.0 121.50 56.36H123.76L126.29 61.0ZM136.18 61.13Q134.83 61.13 133.75 60.52Q132.68 59.90 132.05 58.73Q131.43 57.56 131.43 55.91Q131.43 54.25 132.05 53.08Q132.68 51.90 133.75 51.29Q134.83 50.67 136.18 50.67Q137.53 50.67 138.60 51.29Q139.68 51.90 140.30 53.08Q140.93 54.25 140.93 55.91Q140.93 57.56 140.30 58.73Q139.68 59.90 138.60 60.52Q137.53 61.13 136.18 61.13ZM136.18 59.28Q136.97 59.28 137.56 58.89Q138.15 58.51 138.48 57.75Q138.81 57.00 138.81 55.91Q138.81 54.81 138.48 54.05Q138.15 53.30 137.56 52.91Q136.97 52.53 136.18 52.53Q135.39 52.53 134.80 52.91Q134.20 53.30 133.87 54.06Q133.55 54.82 133.55 55.91Q133.55 57.00 133.87 57.75Q134.20 58.50 134.80 58.89Q135.39 59.28 136.18 59.28ZM151.14 61.13Q149.79 61.13 148.72 60.52Q147.65 59.90 147.03 58.73Q146.41 57.56 146.41 55.91Q146.41 54.25 147.04 53.08Q147.66 51.90 148.73 51.29Q149.80 50.67 151.14 50.67Q152.01 50.67 152.76 50.92Q153.51 51.16 154.09 51.62Q154.67 52.09 155.04 52.76Q155.41 53.43 155.53 54.30H153.41Q153.35 53.87 153.15 53.55Q152.96 53.22 152.67 52.99Q152.38 52.76 152.00 52.64Q151.62 52.53 151.19 52.53Q150.39 52.53 149.79 52.92Q149.20 53.32 148.86 54.07Q148.53 54.83 148.53 55.91Q148.53 57.01 148.87 57.76Q149.20 58.51 149.80 58.90Q150.39 59.28 151.18 59.28Q151.62 59.28 151.99 59.16Q152.36 59.04 152.66 58.81Q152.96 58.58 153.15 58.25Q153.35 57.93 153.42 57.51H155.53Q155.45 58.22 155.11 58.87Q154.77 59.52 154.21 60.03Q153.65 60.54 152.88 60.84Q152.11 61.13 151.14 61.13Z"/></svg>
+<div><p class="edition"><b>Le brief du matin</b> · édition du jour</p><p class="tagline">L'essentiel IT &amp; cyber du Maroc, chaque matin.</p></div></div>
   <h1>Les actualités IT et tech du lundi 7 décembre 2026</h1>
   <p class="sub" id="stats">Édition mise à jour à 5h40 (heure de Casablanca).</p>
   <div class="top">
@@ -81,6 +99,9 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
   </div>
 </div></div>
 
+<div class="band nl"><div class="wrap">
+  <p class="k">Bientôt</p><h2>« Le brief du matin » arrive par e-mail</h2><p>Les actus IT et cyber du Maroc qui comptent, chaque matin dans votre boîte, en 5 minutes. Lancement prochainement.</p>
+</div></div>
 <div class="band alerts"><div class="wrap">
   <h2>Alertes de sécurité CERT-FR</h2>
   <ol id="alerts"></ol>
