@@ -2,4 +2,4 @@ scripts/
 *.py
 *.html
 data.json
-!site/index.html
+!site/**

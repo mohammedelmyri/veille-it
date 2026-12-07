@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fastidious-stardust-4e7365.netlify.app/sitemap.xml
