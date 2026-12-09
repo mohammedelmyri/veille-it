@@ -28,7 +28,7 @@ h2{font-size:clamp(22px,2.4vw,28px);line-height:1.15}
 .nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);max-width:calc(1240px + 10vw)}
 .logo{height:40px;width:auto;display:block;flex:none}
 .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
-.links a{flex:none;text-decoration:none;font-size:14px;font-weight:600;padding:10px 10px;border-radius:4px;color:var(--mute)}
+.links a{flex:none;text-decoration:none;font-size:14px;font-weight:600;padding:10px 8px;border-radius:4px;color:var(--mute)}
 .links a:hover{color:var(--ink);background:var(--chip)}
 .prog{flex:none;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);white-space:nowrap}
 .prog i{display:block;width:72px;height:6px;border-radius:3px;background:var(--chip);overflow:hidden}
@@ -187,9 +187,12 @@ a.open{text-decoration:none;color:inherit}
 dl.why dd{margin:0 0 8px}dl.why dd:last-child{margin-bottom:0}dl.why dt:not(:first-child){color:var(--slate)}
 .wh{font:700 11px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:16px 0 -10px}
 /* sélecteur de langue FR / EN */
-.lang{flex:none;display:flex;gap:2px;font:600 13px Inter,sans-serif;border:1px solid var(--rule);border-radius:4px;padding:2px;margin-left:auto}
-.lang a,.lang b{padding:6px 8px;border-radius:3px;text-decoration:none;color:var(--mute)}
+.lang{flex:none;display:flex;gap:4px;border:1px solid var(--rule);border-radius:6px;padding:3px;background:var(--panel)}
+.lang a,.lang b{display:inline-flex;align-items:center;gap:7px;padding:6px 10px;border-radius:4px;font:600 13px Inter,sans-serif;letter-spacing:.02em;text-decoration:none;color:var(--mute);min-height:34px}
+.lang svg{width:20px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(16,25,30,.18);display:block;flex:none}
 .lang b{background:var(--ink);color:var(--bg)}.lang a:hover{color:var(--ink);background:var(--chip)}
+.lang a:not(:hover) svg{filter:saturate(.75)}
+.lang{margin-left:auto}
 /* menu : page courante (une page par rubrique) */
 .links a[aria-current=page]{color:var(--ink);background:var(--chip);box-shadow:inset 0 -2px 0 var(--red)}
 .crumb a{color:var(--mute)}
@@ -209,3 +212,5 @@ dl.why dd{margin:0 0 8px}dl.why dd:last-child{margin-bottom:0}dl.why dt:not(:fir
 .nx-list a:hover{text-decoration:underline}
 .nx-src{display:block;font:500 11px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--slate);margin-bottom:3px}
 @media(max-width:760px){.nx-in{grid-template-columns:minmax(0,1fr)}}
+/* bandeau de marque : encre + motif d'étoiles de l'identité Veille IT Maroc, filet rouge */
+.brandband{background:#10191e url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='%23182730'%3E%3Crect x='14' y='14' width='32' height='32'/%3E%3Crect x='14' y='14' width='32' height='32' transform='rotate(45 30 30)'/%3E%3Crect x='74' y='74' width='32' height='32'/%3E%3Crect x='74' y='74' width='32' height='32' transform='rotate(45 90 90)'/%3E%3C/g%3E%3Cg fill='%2310191e'%3E%3Ccircle cx='30' cy='30' r='8'/%3E%3Ccircle cx='90' cy='90' r='8'/%3E%3C/g%3E%3C/svg%3E") repeat;color:#f2f5f7;border-top:5px solid #d0110a}
