@@ -58,4 +58,7 @@ window.VIM = { esc, safeUrl, art, hsh };
 /* static pages: <span class="vis" data-art='{"u":..,"c":..,"t":..}'> */
 const fill = () => document.querySelectorAll('[data-art]').forEach(el => { try { el.insertAdjacentHTML('afterbegin', art(JSON.parse(el.dataset.art))); el.removeAttribute('data-art'); } catch (e) {} });
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fill); else fill();
+/* menu : faire apparaître l'entrée de la page courante quand le menu défile (mobile) */
+const navCur = () => document.querySelectorAll('.links a[aria-current]').forEach(a => { const l = a.parentNode; if (l.scrollWidth > l.clientWidth) l.scrollLeft = a.offsetLeft - l.offsetLeft - 12; });
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', navCur); else navCur();
 })();
