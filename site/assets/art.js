@@ -51,7 +51,7 @@ const art = (i, W = 400, H = 200) => {
   return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMinYMid slice" aria-hidden="true"><rect width="${W}" height="${H}" fill="${bg}"/>
   <g fill="none" stroke="#fff" stroke-opacity=".10" stroke-width="1.5"><rect x="${cx-a}" y="${cy-a}" width="${2*a}" height="${2*a}"/><rect x="${cx-a}" y="${cy-a}" width="${2*a}" height="${2*a}" transform="rotate(45 ${cx} ${cy})"/><rect x="${cx-a2}" y="${cy-a2}" width="${2*a2}" height="${2*a2}"/><rect x="${cx-a2}" y="${cy-a2}" width="${2*a2}" height="${2*a2}" transform="rotate(45 ${cx} ${cy})"/><circle cx="${cx}" cy="${cy}" r="${R*.25}"/></g>
   <rect x="24" y="26" width="28" height="3" fill="${ac}"/>
-  <text x="24" y="50" fill="#fff" fill-opacity=".78" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" font-weight="500" letter-spacing="1.4">${esc((CATL[i.c] || '').toUpperCase())}</text>
+  <text x="24" y="50" fill="#fff" fill-opacity=".78" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" font-weight="500" letter-spacing="1.4">${esc((i.cl || CATL[i.c] || '').toUpperCase())}</text>
   <text x="22" y="${H - 28}" fill="#fff" font-family="'Source Serif 4',Georgia,serif" font-size="${fs}" font-weight="600">${esc(src)}</text></svg>`;
 };
 window.VIM = { esc, safeUrl, art, hsh };
