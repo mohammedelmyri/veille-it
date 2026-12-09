@@ -429,7 +429,7 @@ const fbw = i => { const t = i.t || ''; for (const [w, r] of KW) if (r.test(t)) 
 const fb = i => `<span class="fbk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICO[i.c] || ICO.tech}</svg><b>${esc(fbw(i))}</b><i>${esc(i.s)}</i></span>`;
 const vis = (i, label) => {
   if (!PHOTOS) return '';
-  const img = /^(https:\/\/|(\.\.\/)?img\/)/i.test(i.i || '') ? `<img src="${esc(i.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('nop');this.nextSibling.remove();this.remove()"><span class="credit">Photo : ${esc(i.s)}</span>` : '';
+  const img = /^(https:\/\/|(\.\.\/)?img\/)/i.test(i.i || '') ? `<img src="${esc(i.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" onload="var f=this.previousSibling;f&&f.classList&&f.classList.contains('fbk')&&f.remove()" onerror="this.parentNode.classList.add('nop');this.nextSibling.remove();this.remove()"><span class="credit">Photo : ${esc(i.s)}</span>` : '';
   return `<span class="vis c-${i.c}${img ? '' : ' nop'}">${fb(i)}${img}<span class="tagc">${esc(label || LBL[i.c])}</span></span>`;
 };
 const why = i => i.w ? `<dl class="why"><dt>Pourquoi c'est important</dt><dd>${esc(i.w)}</dd>${i.q ? `<dt>Qui est concerné</dt><dd>${esc(i.q)}</dd>` : ''}${i.a ? `<dt>Action recommandée</dt><dd>${esc(i.a)}</dd>` : ''}</dl>` : '';
