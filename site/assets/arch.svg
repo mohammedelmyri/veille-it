@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2400 0 3000 400" width="3000" height="400" preserveAspectRatio="xMaxYMax slice">
+<path fill-rule="evenodd" fill="#10191e" fill-opacity=".88" d="M-2400 0H600V400H-2400Z M 318 400 L 318 212 A 118 118 0 1 1 522 212 L 522 400 Z"/>
+<rect x="282" y="26" width="276" height="400" fill="none" stroke="#e8a317" stroke-width="2" stroke-opacity=".75"/>
+<rect x="290" y="34" width="260" height="400" fill="none" stroke="#e9dcc0" stroke-width="1" stroke-opacity=".4"/>
+<path d="M 318 400 L 318 212 A 118 118 0 1 1 522 212 L 522 400" fill="none" stroke="#e9dcc0" stroke-width="3" stroke-opacity=".85"/>
+<path d="M 308 400 L 308 212 A 128 128 0 1 1 532 212 L 532 400" fill="none" stroke="#d0110a" stroke-width="2" stroke-opacity=".9"/>
+<path d="M 300 400 L 300 212 A 136 136 0 1 1 540 212 L 540 400" fill="none" stroke="#e9dcc0" stroke-width="1" stroke-opacity=".45"/>
+<g fill="#e8a317" fill-opacity=".85"><rect x="296" y="40" width="12" height="12" transform="rotate(45 302 46)"/><rect x="532" y="40" width="12" height="12" transform="rotate(45 538 46)"/></g>
+</svg>
