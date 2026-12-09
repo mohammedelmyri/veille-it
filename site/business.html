@@ -251,6 +251,20 @@ body[data-page=maroc] .mar header h2,body[data-page=maroc] .mar .k{display:none}
 #rub .sec:first-of-type{margin-top:18px}#rub .sec header{display:none}
 body:not([data-page=une]) .mast{border-bottom:0;padding-bottom:0}
 @media(max-width:760px){.nav .wrap{flex-wrap:wrap;row-gap:2px;padding-bottom:4px}.nav .logo{height:34px}.links{order:3;flex-basis:100%;margin:0 -6px}.lang{margin-left:auto}}
+/* bloc « À lire ensuite » : en bas de chaque page, donne envie d'aller à la rubrique suivante du menu */
+.nxt{background:var(--panel);border-top:1px solid var(--rule)}
+.nx-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(18px,3vw,44px);align-items:start}
+.nx-in.solo{grid-template-columns:minmax(0,1fr)}
+.nx-k{margin:0 0 6px;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.nx-txt h2{font-size:clamp(26px,3vw,34px)}.nx-txt h2 a{text-decoration:none;color:var(--ink)}.nx-txt h2 a:hover{text-decoration:underline}
+.nx-txt p{margin:8px 0 0;color:var(--mute);max-width:52ch}.nx-txt .nx-n{font-size:14px;font-weight:600;color:var(--ink)}
+.nx-go{display:inline-flex;align-items:center;margin-top:16px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:4px;min-height:44px}
+.nx-go:hover{filter:brightness(1.08)}
+.nx-list{list-style:none;margin:0;padding:0}.nx-list li{border-top:1px solid var(--rule)}.nx-list li:first-child{border-top:2px solid var(--ink)}
+.nx-list a{display:block;padding:12px 0;text-decoration:none;color:var(--ink);font:600 17px/1.3 "Source Serif 4",Georgia,serif}
+.nx-list a:hover{text-decoration:underline}
+.nx-src{display:block;font:500 11px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--slate);margin-bottom:3px}
+@media(max-width:760px){.nx-in{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body class="pending" data-page="business">
@@ -309,6 +323,7 @@ body:not([data-page=une]) .mast{border-bottom:0;padding-bottom:0}
   <div id="list"></div>
 </div></main>
 
+<section class="band nxt" aria-label="À lire ensuite"><div class="wrap"><div class="nx-in"><div class="nx-txt"><p class="nx-k">À lire ensuite</p><h2><a href="tech.html">Produits et tech</a></h2><p>Logiciels, produits et tech grand public.</p><p class="nx-n">18 articles</p><a class="nx-go" href="tech.html">Aller à : Produits et tech →</a></div><ol class="nx-list"><li><a href="a/a17ssccd.html"><span class="nx-src">LeMagIT</span>L&#x27;avènement de la station de travail IA</a></li><li><a href="a/a1uynlib.html"><span class="nx-src">BleepingComputer</span>Microsoft résout les problèmes de SQL Server causés par les mises à jour Windows</a></li><li><a href="a/a5yxw4r.html"><span class="nx-src">BleepingComputer</span>Microsoft corrige les problèmes de démarrage causés par de récentes mises à jour Windows</a></li></ol></div></div></section>
 <footer class="band"><div class="wrap">
   <div><h3>Veille IT Maroc</h3><p>L'essentiel IT &amp; cyber du Maroc, mis à jour en continu.</p>
     <div class="flinks"><a href="alertes/">Alertes de sécurité</a><a href="archives/">Éditions précédentes</a><a href="a-propos.html">À propos</a><a href="contact.html">Contact et suggestions</a><a href="https://www.linkedin.com/company/veille-it-maroc" target="_blank" rel="noopener">LinkedIn</a></div></div>
