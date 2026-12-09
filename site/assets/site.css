@@ -227,7 +227,7 @@ html,body{overflow-x:clip}
 .fbk svg{position:absolute;inset:auto;right:-6%;top:50%;width:52%;height:auto;transform:translateY(-50%);opacity:.16;color:#fff}
 .fbk b{position:relative;font:600 clamp(22px,2.4vw,30px)/1.1 "Source Serif 4",Georgia,serif;letter-spacing:-.01em;max-width:80%}
 .fbk i{position:relative;font:500 11px/1 "IBM Plex Mono",monospace;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#e0b354}
-.next .fbk b,.rel .fbk b{font-size:15px}.next .fbk,.rel .fbk{padding:10px}.next .fbk i,.rel .fbk i{display:none}
+.next .fbk b,.rel .fbk b,.next .fbk i,.rel .fbk i{display:none}.next .fbk svg,.rel .fbk svg{right:auto;left:50%;width:56%;transform:translate(-50%,-50%);opacity:.55}.next .fbk::after,.rel .fbk::after{height:5px;background-size:20px 5px}
 
 /* bandeaux photo (générés) */
 html[lang=fr] .ph-essentiel,html[lang=fr] .ph-maroc,html[lang=fr] .ph-cyber,html[lang=fr] .ph-ia,html[lang=fr] .ph-cloud,html[lang=fr] .ph-business,html[lang=fr] .ph-tech,html[lang=fr] .ph-agenda,html[lang=fr] .ph-alertes{position:relative;background-color:#10191e;background-image:linear-gradient(90deg,rgba(16,25,30,.94) 0,rgba(16,25,30,.72) 48%,rgba(16,25,30,.28) 100%),linear-gradient(0deg,rgba(16,25,30,.6),rgba(16,25,30,0) 55%),var(--ph);background-size:auto,auto,cover;background-position:0 0,0 0,var(--pp,50% 50%);background-repeat:no-repeat;border-bottom:0;padding-bottom:calc(clamp(26px,3.6vw,44px) + 12px)!important}
