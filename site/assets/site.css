@@ -190,3 +190,6 @@ dl.why dd{margin:0 0 8px}dl.why dd:last-child{margin-bottom:0}dl.why dt:not(:fir
 .lang{flex:none;display:flex;gap:2px;font:600 13px Inter,sans-serif;border:1px solid var(--rule);border-radius:4px;padding:2px;margin-left:auto}
 .lang a,.lang b{padding:6px 8px;border-radius:3px;text-decoration:none;color:var(--mute)}
 .lang b{background:var(--ink);color:var(--bg)}.lang a:hover{color:var(--ink);background:var(--chip)}
+/* menu : page courante (une page par rubrique) */
+.links a[aria-current=page]{color:var(--ink);background:var(--chip);box-shadow:inset 0 -2px 0 var(--red)}
+.crumb a{color:var(--mute)}
