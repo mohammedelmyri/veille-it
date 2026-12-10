@@ -258,6 +258,10 @@ main.band:has(.ab-hero)::after{right:0;background-image:url("../img/apropos-fond
 .author,html[lang=ar] .author{padding:18px}.author::before,.author::after{display:none}
 @media(max-width:520px){.author,html[lang=ar] .author{padding:18px}}
 
+/* Grands écrans : colonne plus large (1440 px, 1600 px au-delà de 2100 px), 4 cartes par ligne sur l'accueil */
+@media(min-width:1560px){.wrap{max-width:1440px}.nav .wrap{max-width:calc(1440px + 10vw)}.lat .grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:2100px){.wrap{max-width:1600px}.nav .wrap{max-width:calc(1600px + 10vw)}}
+
 /* bandeaux photo (générés) */
 html[lang=fr] .ph-essentiel,html[lang=fr] .ph-maroc,html[lang=fr] .ph-cyber,html[lang=fr] .ph-ia,html[lang=fr] .ph-cloud,html[lang=fr] .ph-business,html[lang=fr] .ph-tech,html[lang=fr] .ph-agenda,html[lang=fr] .ph-alertes{position:relative;background-color:#10191e;background-image:linear-gradient(90deg,rgba(16,25,30,.94) 0,rgba(16,25,30,.72) 48%,rgba(16,25,30,.28) 100%),linear-gradient(0deg,rgba(16,25,30,.6),rgba(16,25,30,0) 55%),var(--ph);background-size:auto,auto,cover;background-position:0 0,0 0,var(--pp,50% 50%);background-repeat:no-repeat;border-bottom:0;padding-bottom:calc(clamp(26px,3.6vw,44px) + 12px)!important}
 html[lang=fr] .ph-essentiel::before,html[lang=fr] .ph-maroc::before,html[lang=fr] .ph-cyber::before,html[lang=fr] .ph-ia::before,html[lang=fr] .ph-cloud::before,html[lang=fr] .ph-business::before,html[lang=fr] .ph-tech::before,html[lang=fr] .ph-agenda::before,html[lang=fr] .ph-alertes::before{position:absolute;right:14px;bottom:10px;font:11px/1.3 Inter,sans-serif;color:#dfe5e8;opacity:.8;text-shadow:0 1px 4px rgba(0,0,0,.8);max-width:46%;text-align:right;pointer-events:none}
