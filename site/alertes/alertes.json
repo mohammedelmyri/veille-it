@@ -1,7 +1,209 @@
 {
-"generated": "2026-12-09T12:44:35Z",
+"generated": "2026-12-10T05:01:47Z",
 "about": "Historique des alertes de sécurité de Veille IT Maroc (45 jours).",
 "entries": [
+{
+"t": "CERTFR-2026-ALE-020 - Vulnérabilité dans Microsoft .NET",
+"u": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+"d": "2026-12-09",
+"r": "La faille NemesIIS permet à un attaquant non authentifié d'exécuter du code à distance sur un serveur Windows exécutant ASP.NET ; des preuves de concept sont publiques et le CERT-FR constate des tentatives d'exploitation.",
+"cve": [
+"CVE-2026-142748"
+],
+"prod": ".NET Framework 3.5 et branches 4.6.2 à 4.8.1 (serveurs Windows exécutant ASP.NET)",
+"ex": "tentatives",
+"ext": "Preuves de concept publiques et tentatives d'exploitation constatées (CERT-FR, 9 décembre 2026).",
+"fix": "oui",
+"fixt": "Correctifs publiés par Microsoft le 8 décembre 2026 (voir le bulletin de l'éditeur).",
+"mit": "Appliquer les correctifs .NET Framework ; à défaut, ajouter dans web.config AppContextSwitchOverrides avec Switch.System.IO.UseLegacyPathHandling=false.",
+"st": "Première version le 9 décembre 2026",
+"t_en": "CERTFR-2026-ALE-020 - Vulnerability in Microsoft .NET",
+"r_en": "The NemesIIS flaw lets an unauthenticated attacker execute code remotely on a Windows server running ASP.NET; proofs of concept are public and CERT-FR has observed exploitation attempts.",
+"prod_en": ".NET Framework 3.5 and branches 4.6.2 to 4.8.1 (Windows servers running ASP.NET)",
+"ext_en": "Public proofs of concept and exploitation attempts observed (CERT-FR, 9 December 2026).",
+"fixt_en": "Patches released by Microsoft on 8 December 2026 (see the vendor bulletin).",
+"mit_en": "Apply the .NET Framework patches; otherwise, add AppContextSwitchOverrides with Switch.System.IO.UseLegacyPathHandling=false in web.config.",
+"st_en": "First version on 9 December 2026",
+"src": "CERT-FR",
+"id": "CERTFR-2026-ALE-020",
+"cvss": "9,8 (CVSS 3.1)",
+"cvss_src": "cve.org"
+},
+{
+"src": "Fortinet",
+"id": "FG-IR-26-290",
+"t": "FortiManager et FortiAnalyzer : contournement d'authentification exploité (FG-IR-26-290)",
+"u": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+"d": "2026-12-09",
+"r": "Une faille d'authentification permet à un attaquant non authentifié d'exécuter du code ou des commandes via des requêtes HTTP(S) forgées ; Fortinet la signale exploitée sur FortiManager.",
+"cve": [
+"CVE-2026-147577"
+],
+"prod": "FortiManager et FortiAnalyzer (et Cloud) 8.0.1 à 8.0.2 et 7.6.8",
+"ex": "active",
+"ext": "Exploitée dans la nature sur FortiManager selon Fortinet, qui publie des indicateurs de compromission.",
+"fix": "oui",
+"fixt": "8.0.3 ou 7.6.9 et supérieures (7.4 et 7.2 non affectées).",
+"mit": "Mettre à jour ; à défaut, limiter l'interface d'administration aux IP des administrateurs (local-in, trusted hosts) ou désactiver HTTP/HTTPS.",
+"st": "Publié le 9 décembre 2026",
+"cvss": "9,6 (CVSS 3.1)",
+"sev": "critique",
+"pu": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+"t_en": "FortiManager and FortiAnalyzer: exploited authentication bypass (FG-IR-26-290)",
+"r_en": "An authentication flaw lets an unauthenticated attacker execute code or commands through crafted HTTP(S) requests; Fortinet reports it exploited on FortiManager.",
+"prod_en": "FortiManager and FortiAnalyzer (and Cloud) 8.0.1 to 8.0.2 and 7.6.8",
+"ext_en": "Exploited in the wild on FortiManager according to Fortinet, which publishes indicators of compromise.",
+"fixt_en": "8.0.3 or 7.6.9 and later (7.4 and 7.2 not affected).",
+"mit_en": "Update; otherwise, restrict the admin interface to administrators' IPs (local-in, trusted hosts) or disable HTTP/HTTPS.",
+"st_en": "Published on 9 December 2026"
+},
+{
+"src": "Fortinet",
+"id": "FG-IR-26-295",
+"t": "FortiManager et FortiAnalyzer : exécution de code sans authentification via clusterd (FG-IR-26-295)",
+"u": "https://www.fortiguard.com/psirt/FG-IR-26-295",
+"d": "2026-12-09",
+"r": "Une traversée de répertoire dans le service clusterd permet à un attaquant non authentifié d'exécuter du code ou des commandes via des paquets forgés.",
+"cve": [
+"CVE-2026-149137"
+],
+"prod": "FortiManager et FortiAnalyzer (et Cloud) 8.0.0 à 8.0.1, 7.6.0 à 7.6.7, 7.4.0 à 7.4.11, 7.2.0 à 7.2.12",
+"ex": "",
+"ext": "Aucune exploitation connue selon Fortinet (découverte interne).",
+"fix": "oui",
+"fixt": "8.0.2, 7.6.8, 7.4.12 ou 7.2.13 et supérieures.",
+"mit": "Mettre à jour : aucun contournement n'est proposé.",
+"st": "Publié le 9 décembre 2026",
+"cvss": "9,8 (CVSS 3)",
+"sev": "critique",
+"pu": "https://www.fortiguard.com/psirt/FG-IR-26-295",
+"t_en": "FortiManager and FortiAnalyzer: unauthenticated code execution via clusterd (FG-IR-26-295)",
+"r_en": "A path traversal in the clusterd service lets an unauthenticated attacker execute code or commands through crafted packets.",
+"prod_en": "FortiManager and FortiAnalyzer (and Cloud) 8.0.0 to 8.0.1, 7.6.0 to 7.6.7, 7.4.0 to 7.4.11, 7.2.0 to 7.2.12",
+"ext_en": "No known exploitation according to Fortinet (found internally).",
+"fixt_en": "8.0.2, 7.6.8, 7.4.12 or 7.2.13 and later.",
+"mit_en": "Update: no workaround is offered.",
+"st_en": "Published on 9 December 2026"
+},
+{
+"src": "CERT-FR (avis)",
+"id": "CERTFR-2026-AVI-1704",
+"t": "Ivanti IT Service Management et Virtual Traffic Manager : exécution de code à distance (CERTFR-2026-AVI-1704)",
+"u": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+"d": "2026-12-09",
+"r": "Plusieurs failles dans Ivanti ITSM et Virtual Traffic Manager permettent notamment une exécution de code arbitraire à distance, un contournement de la politique de sécurité et des injections SQL.",
+"cve": [
+"CVE-2026-126124",
+"CVE-2026-126125",
+"CVE-2026-126126",
+"CVE-2026-126127",
+"CVE-2026-141275",
+"CVE-2026-142393"
+],
+"prod": "Ivanti ITSM Cloud 2026.3.x avant 2026.3.1.3 ; ITSM On-Prem 2025.3, 2025.4, 2026.1 et 2026.2 sans le correctif de novembre 2026 ; Virtual Traffic Manager avant 22.9R7",
+"ex": "",
+"ext": "Aucune exploitation mentionnée par le CERT-FR.",
+"fix": "oui",
+"fixt": "ITSM Cloud 2026.3.1.3 ; ITSM On-Prem : correctif de novembre 2026 ; VTM 22.9R7.",
+"mit": "Appliquer les correctifs Ivanti ; restreindre l'accès aux interfaces d'administration.",
+"st": "Première version le 9 décembre 2026",
+"sev": "critique",
+"pu": "https://forums.ivanti.com/s/article/Security-Advisory-Ivanti-ITSM-Multiple-CVEs",
+"t_en": "Ivanti IT Service Management and Virtual Traffic Manager: remote code execution (CERTFR-2026-AVI-1704)",
+"r_en": "Several flaws in Ivanti ITSM and Virtual Traffic Manager notably allow remote arbitrary code execution, security policy bypass and SQL injection.",
+"prod_en": "Ivanti ITSM Cloud 2026.3.x before 2026.3.1.3; ITSM On-Prem 2025.3, 2025.4, 2026.1 and 2026.2 without the November 2026 patch; Virtual Traffic Manager before 22.9R7",
+"ext_en": "No exploitation mentioned by CERT-FR.",
+"fixt_en": "ITSM Cloud 2026.3.1.3; ITSM On-Prem: November 2026 patch; VTM 22.9R7.",
+"mit_en": "Apply the Ivanti patches; restrict access to administration interfaces.",
+"st_en": "First version on 9 December 2026",
+"cvss": "9,8 (CVSS 3.1)",
+"cvss_src": "cve.org"
+},
+{
+"src": "SAP",
+"id": "Note 3847861",
+"t": "SAP Commerce Cloud et BTP Kyma API Gateway : deux failles notées 10,0",
+"u": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html",
+"d": "2026-12-08",
+"r": "Le Patch Day de décembre corrige un contrôle d'autorisation manquant dans SAP Commerce Cloud (yForms) et un contournement d'autorisation dans l'API Gateway de SAP BTP Kyma, tous deux notés 10,0.",
+"cve": [
+"CVE-2026-120171",
+"CVE-2026-120164"
+],
+"prod": "SAP Commerce Cloud COM_CLOUD 2211-JDK21 (yForms) ; SAP BTP Kyma Runtime API Gateway 3.12.1 et antérieures",
+"ex": "",
+"ext": "Aucune exploitation mentionnée par SAP.",
+"fix": "oui",
+"fixt": "Note SAP 3847861 pour Commerce Cloud ; API Gateway 3.12.2 (avis GHSA-5gqh-vj87-4rjh).",
+"mit": "Appliquer les notes du Patch Day de décembre 2026.",
+"st": "Publié le 8 décembre 2026",
+"cvss": "10,0 (CVSS 3.1)",
+"sev": "critique",
+"pu": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html",
+"t_en": "SAP Commerce Cloud and BTP Kyma API Gateway: two flaws rated 10.0",
+"r_en": "December's Patch Day fixes a missing authorisation check in SAP Commerce Cloud (yForms) and an authorisation bypass in the SAP BTP Kyma API Gateway, both rated 10.0.",
+"prod_en": "SAP Commerce Cloud COM_CLOUD 2211-JDK21 (yForms); SAP BTP Kyma Runtime API Gateway 3.12.1 and earlier",
+"ext_en": "No exploitation mentioned by SAP.",
+"fixt_en": "SAP Note 3847861 for Commerce Cloud; API Gateway 3.12.2 (advisory GHSA-5gqh-vj87-4rjh).",
+"mit_en": "Apply the December 2026 Patch Day notes.",
+"st_en": "Published on 8 December 2026"
+},
+{
+"src": "WatchGuard",
+"id": "CVE-2026-93887",
+"t": "WatchGuard Fireware OS : exécution de code sans authentification via IKEv2 EAP-MSCHAPv2",
+"u": "https://psirt.watchguard.com/CVE-2026-93887/",
+"d": "2026-12-08",
+"r": "Un débordement de tas dans l'authentification IKEv2 EAP-MSCHAPv2 permet à un attaquant distant non authentifié d'exécuter du code arbitraire, si le Mobile VPN IKEv2 avec EAP-MSCHAPv2 est activé.",
+"cve": [
+"CVE-2026-93887"
+],
+"prod": "Fireware OS 2025.1 à 2026.5 exclu et 12.0 à 12.12.5 exclu ; T15/T35 : 12.0 à 12.5.23 exclu",
+"ex": "",
+"ext": "Aucune exploitation connue selon WatchGuard.",
+"fix": "oui",
+"fixt": "Fireware OS 2026.5, 12.12.5 ou 12.5.23 (T15/T35).",
+"mit": "Mettre à jour les Firebox, en priorité celles qui utilisent le Mobile VPN IKEv2.",
+"st": "Publié le 8 décembre 2026",
+"cvss": "9,3 (CVSS 4.0)",
+"sev": "critique",
+"pu": "https://psirt.watchguard.com/CVE-2026-93887/",
+"t_en": "WatchGuard Fireware OS: unauthenticated code execution via IKEv2 EAP-MSCHAPv2",
+"r_en": "A heap overflow in IKEv2 EAP-MSCHAPv2 authentication lets a remote unauthenticated attacker execute arbitrary code, if Mobile VPN with IKEv2 and EAP-MSCHAPv2 is enabled.",
+"prod_en": "Fireware OS 2025.1 up to (excluding) 2026.5 and 12.0 up to (excluding) 12.12.5; T15/T35: 12.0 up to (excluding) 12.5.23",
+"ext_en": "No known exploitation according to WatchGuard.",
+"fixt_en": "Fireware OS 2026.5, 12.12.5 or 12.5.23 (T15/T35).",
+"mit_en": "Update Firebox appliances, starting with those using Mobile VPN with IKEv2.",
+"st_en": "Published on 8 December 2026"
+},
+{
+"src": "WatchGuard",
+"id": "CVE-2026-142511",
+"t": "WatchGuard System Manager : absence d'authentification sur le Management Server",
+"u": "https://psirt.watchguard.com/CVE-2026-142511/",
+"d": "2026-12-08",
+"r": "Un attaquant distant non authentifié peut lire des données de configuration sensibles, modifier la configuration du serveur ou le magasin d'identifiants via un point de gestion exposé.",
+"cve": [
+"CVE-2026-142511"
+],
+"prod": "WatchGuard System Manager 12.0 et supérieures, antérieures à 2026.5",
+"ex": "",
+"ext": "Aucune exploitation connue selon WatchGuard.",
+"fix": "oui",
+"fixt": "WatchGuard System Manager 2026.5 et supérieures.",
+"mit": "Mettre à jour et ne pas exposer le Management Server sur Internet.",
+"st": "Publié le 8 décembre 2026",
+"cvss": "9,9 (CVSS 4.0)",
+"sev": "critique",
+"pu": "https://psirt.watchguard.com/CVE-2026-142511/",
+"t_en": "WatchGuard System Manager: missing authentication on the Management Server",
+"r_en": "A remote unauthenticated attacker can read sensitive configuration data, change the server configuration or the credential store through an exposed management endpoint.",
+"prod_en": "WatchGuard System Manager 12.0 and later, before 2026.5",
+"ext_en": "No known exploitation according to WatchGuard.",
+"fixt_en": "WatchGuard System Manager 2026.5 and later.",
+"mit_en": "Update and do not expose the Management Server to the internet.",
+"st_en": "Published on 8 December 2026"
+},
 {
 "id": "KEV:CVE-2026-145693",
 "src": "CISA KEV",
@@ -1668,6 +1870,71 @@
 "cvss": "9,6 (CVSS 3.1)",
 "ssvc": "",
 "at": "2026-12-09"
+},
+"CVE-2026-142748": {
+"cvss": "9,8 (CVSS 3.1)",
+"ssvc": "active",
+"at": "2026-12-10"
+},
+"CVE-2026-147577": {
+"cvss": "9,6 (CVSS 3.1)",
+"ssvc": "",
+"at": "2026-12-10"
+},
+"CVE-2026-149137": {
+"cvss": "9,8 (CVSS 3.1)",
+"ssvc": "",
+"at": "2026-12-10"
+},
+"CVE-2026-126124": {
+"cvss": "10 (CVSS 3.1)",
+"ssvc": "",
+"at": "2026-12-10"
+},
+"CVE-2026-126125": {
+"cvss": "8,8 (CVSS 3.1)",
+"ssvc": "",
+"at": "2026-12-10"
+},
+"CVE-2026-126126": {
+"cvss": "8,8 (CVSS 3.1)",
+"ssvc": "",
+"at": "2026-12-10"
+},
+"CVE-2026-126127": {
+"cvss": "8,8 (CVSS 3.1)",
+"ssvc": "",
+"at": "2026-12-10"
+},
+"CVE-2026-141275": {
+"cvss": "9,8 (CVSS 3.1)",
+"ssvc": "",
+"at": "2026-12-10"
+},
+"CVE-2026-142393": {
+"cvss": "7,2 (CVSS 3.1)",
+"ssvc": "",
+"at": "2026-12-10"
+},
+"CVE-2026-120171": {
+"cvss": "10 (CVSS 3.1)",
+"ssvc": "",
+"at": "2026-12-10"
+},
+"CVE-2026-120164": {
+"cvss": "10 (CVSS 3.1)",
+"ssvc": "",
+"at": "2026-12-10"
+},
+"CVE-2026-93887": {
+"cvss": "9,3 (CVSS 4.0)",
+"ssvc": "",
+"at": "2026-12-10"
+},
+"CVE-2026-142511": {
+"cvss": "9,9 (CVSS 4.0)",
+"ssvc": "",
+"at": "2026-12-10"
 }
 }
 }
