@@ -1,0 +1,278 @@
+{
+ "maj": "2026-12-10",
+ "offres": [
+  {
+   "id": "ammc-support",
+   "secteur": "public",
+   "publie": "2026-12-01",
+   "limite": "2026-12-15",
+   "postes": 1,
+   "ville": {
+    "fr": "Rabat",
+    "en": "Rabat",
+    "ar": "الرباط"
+   },
+   "organisme": {
+    "fr": "Autorité Marocaine du Marché des Capitaux (AMMC)",
+    "en": "Moroccan Capital Market Authority (AMMC)",
+    "ar": "الهيئة المغربية لسوق الرساميل"
+   },
+   "titre": {
+    "fr": "Chargé(e) du support informatique",
+    "en": "IT support officer",
+    "ar": "مكلف(ة) بالدعم المعلوماتي"
+   },
+   "niveau": {
+    "fr": "Bac+2",
+    "en": "2-year degree",
+    "ar": "باك+2"
+   },
+   "resume": {
+    "fr": "Poste rattaché au service Infrastructure et exploitation SI de la Direction transformation digitale.",
+    "en": "Reports to the IT infrastructure and operations team within the digital transformation department.",
+    "ar": "منصب تابع لمصلحة البنية التحتية واستغلال نظم المعلومات بمديرية التحول الرقمي."
+   },
+   "url": "https://www.emploi-public.ma/fr/concours/details/64b2ab33-240f-4489-b177-daad2bdc514b",
+   "domaine": "support"
+  },
+  {
+   "id": "2m-technicien",
+   "secteur": "public",
+   "publie": "2026-11-26",
+   "limite": "2026-12-11",
+   "postes": 1,
+   "ville": {
+    "fr": "Casablanca",
+    "en": "Casablanca",
+    "ar": "الدار البيضاء"
+   },
+   "organisme": {
+    "fr": "SOREAD 2M",
+    "en": "SOREAD 2M",
+    "ar": "صورياد دوزيم"
+   },
+   "titre": {
+    "fr": "Technicien informatique (CDI)",
+    "en": "IT technician (permanent)",
+    "ar": "تقني معلوميات (عقد غير محدد المدة)"
+   },
+   "niveau": {
+    "fr": "Technicien spécialisé",
+    "en": "Specialised technician",
+    "ar": "تقني متخصص"
+   },
+   "resume": {
+    "fr": "Poste au pôle Support, avec une expérience professionnelle justifiée.",
+    "en": "Support team role; proven work experience required.",
+    "ar": "منصب بقطب الدعم مع خبرة مهنية مثبتة."
+   },
+   "url": "https://www.emploi-public.ma/fr/concours/details/1e96ae25-71ea-46b8-8867-53ac0ce6201f",
+   "domaine": "support",
+   "sigle": "2M"
+  },
+  {
+   "id": "tamwilcom-cdp",
+   "secteur": "public",
+   "publie": "2026-11-17",
+   "limite": "2026-12-11",
+   "postes": 1,
+   "ville": {
+    "fr": "Rabat",
+    "en": "Rabat",
+    "ar": "الرباط"
+   },
+   "organisme": {
+    "fr": "Tamwilcom",
+    "en": "Tamwilcom",
+    "ar": "تمويلكم"
+   },
+   "titre": {
+    "fr": "Chef de projet informatique",
+    "en": "IT project manager",
+    "ar": "رئيس مشروع معلوماتي"
+   },
+   "niveau": {
+    "fr": "Bac+5, 5 ans d'expérience",
+    "en": "Master's, 5 years' experience",
+    "ar": "باك+5، خبرة 5 سنوات"
+   },
+   "resume": {
+    "fr": "Pilotage de projets informatiques au siège de Rabat.",
+    "en": "Leads IT projects at the Rabat head office.",
+    "ar": "قيادة المشاريع المعلوماتية بالمقر الرئيسي بالرباط."
+   },
+   "url": "https://www.emploi-public.ma/fr/concours/details/243c1db1-06be-4d43-ad58-ff231782de00",
+   "domaine": "projet"
+  },
+  {
+   "id": "uiz-admin-feg",
+   "secteur": "public",
+   "publie": "2026-12-02",
+   "limite": "2026-12-17",
+   "postes": 1,
+   "ville": {
+    "fr": "Agadir",
+    "en": "Agadir",
+    "ar": "أكادير"
+   },
+   "organisme": {
+    "fr": "Université Ibn Zohr",
+    "en": "Ibn Zohr University",
+    "ar": "جامعة ابن زهر"
+   },
+   "titre": {
+    "fr": "Administrateur 2e grade, spécialité informatique",
+    "en": "Administrator (grade 2), IT specialty",
+    "ar": "متصرف من الدرجة الثانية، تخصص معلوميات"
+   },
+   "niveau": {
+    "fr": "Master",
+    "en": "Master's",
+    "ar": "ماستر"
+   },
+   "resume": {
+    "fr": "Poste à la Faculté d'économie et de gestion d'Agadir. Concours le 20 décembre.",
+    "en": "Based at the Faculty of Economics and Management in Agadir. Exam on 20 December.",
+    "ar": "منصب بكلية الاقتصاد والتدبير بأكادير. المباراة يوم 20 دجنبر."
+   },
+   "url": "https://www.emploi-public.ma/fr/concours/details/9f97038c-e309-4c44-9e25-bab7eed1377b",
+   "domaine": "admin"
+  },
+  {
+   "id": "uiz-tech-smara",
+   "secteur": "public",
+   "publie": "2026-12-02",
+   "limite": "2026-12-17",
+   "postes": 1,
+   "ville": {
+    "fr": "Smara",
+    "en": "Smara",
+    "ar": "السمارة"
+   },
+   "organisme": {
+    "fr": "Université Ibn Zohr",
+    "en": "Ibn Zohr University",
+    "ar": "جامعة ابن زهر"
+   },
+   "titre": {
+    "fr": "Technicien 3e grade, spécialité informatique",
+    "en": "Technician (grade 3), IT specialty",
+    "ar": "تقني من الدرجة الثالثة، تخصص معلوميات"
+   },
+   "niveau": {
+    "fr": "DTS (OFPPT) ou équivalent",
+    "en": "Specialised technician diploma",
+    "ar": "دبلوم تقني متخصص"
+   },
+   "resume": {
+    "fr": "Poste à la Faculté des sciences humaines et sociales de Smara. Concours le 20 décembre.",
+    "en": "Based at the Faculty of Humanities and Social Sciences in Smara. Exam on 20 December.",
+    "ar": "منصب بكلية العلوم الإنسانية والاجتماعية بالسمارة. المباراة يوم 20 دجنبر."
+   },
+   "url": "https://www.emploi-public.ma/fr/concours/details/442c54e3-50c8-46e9-a25e-203ae0ac9c0c",
+   "domaine": "support"
+  },
+  {
+   "id": "uiz-mc-guelmim",
+   "secteur": "public",
+   "publie": "2026-11-26",
+   "limite": "2026-12-12",
+   "postes": 1,
+   "ville": {
+    "fr": "Guelmim",
+    "en": "Guelmim",
+    "ar": "كلميم"
+   },
+   "organisme": {
+    "fr": "Université Ibn Zohr",
+    "en": "Ibn Zohr University",
+    "ar": "جامعة ابن زهر"
+   },
+   "titre": {
+    "fr": "Enseignant-chercheur en informatique, réseaux et sécurité",
+    "en": "Lecturer in computing, networks and security",
+    "ar": "أستاذ باحث في المعلوميات والشبكات والأمن المعلوماتي"
+   },
+   "niveau": {
+    "fr": "Doctorat",
+    "en": "PhD",
+    "ar": "دكتوراه"
+   },
+   "resume": {
+    "fr": "Poste à la Faculté des sciences et techniques de Guelmim. Concours le 18 décembre.",
+    "en": "Based at the Faculty of Science and Technology in Guelmim. Exam on 18 December.",
+    "ar": "منصب بكلية العلوم والتقنيات بكلميم. المباراة يوم 18 دجنبر."
+   },
+   "url": "https://www.emploi-public.ma/fr/concours/details/5b04d48a-fc64-4b3c-8368-971ac881c580",
+   "domaine": "enseignement"
+  },
+  {
+   "id": "uiz-mc-dakhla",
+   "secteur": "public",
+   "publie": "2026-11-26",
+   "limite": "2026-12-12",
+   "postes": 1,
+   "ville": {
+    "fr": "Dakhla",
+    "en": "Dakhla",
+    "ar": "الداخلة"
+   },
+   "organisme": {
+    "fr": "Université Ibn Zohr",
+    "en": "Ibn Zohr University",
+    "ar": "جامعة ابن زهر"
+   },
+   "titre": {
+    "fr": "Enseignant-chercheur en informatique",
+    "en": "Lecturer in computing",
+    "ar": "أستاذ باحث في المعلوميات"
+   },
+   "niveau": {
+    "fr": "Doctorat",
+    "en": "PhD",
+    "ar": "دكتوراه"
+   },
+   "resume": {
+    "fr": "Poste à l'École supérieure de technologie de Dakhla. Concours le 18 décembre.",
+    "en": "Based at the Higher School of Technology in Dakhla. Exam on 18 December.",
+    "ar": "منصب بالمدرسة العليا للتكنولوجيا بالداخلة. المباراة يوم 18 دجنبر."
+   },
+   "url": "https://www.emploi-public.ma/fr/concours/details/9c3a6483-248d-4aa2-af87-b4cbd0cc838f",
+   "domaine": "enseignement"
+  },
+  {
+   "id": "uiz-mc-taroudant",
+   "secteur": "public",
+   "publie": "2026-12-02",
+   "limite": "2026-12-18",
+   "postes": 1,
+   "ville": {
+    "fr": "Taroudant",
+    "en": "Taroudant",
+    "ar": "تارودانت"
+   },
+   "organisme": {
+    "fr": "Université Ibn Zohr",
+    "en": "Ibn Zohr University",
+    "ar": "جامعة ابن زهر"
+   },
+   "titre": {
+    "fr": "Enseignant-chercheur en informatique, cloud et réseaux",
+    "en": "Lecturer in computing, cloud and networks",
+    "ar": "أستاذ باحث في المعلوميات والحوسبة السحابية والشبكات"
+   },
+   "niveau": {
+    "fr": "Doctorat",
+    "en": "PhD",
+    "ar": "دكتوراه"
+   },
+   "resume": {
+    "fr": "Poste à l'ENSIASD de Taroudant. Concours le 22 décembre.",
+    "en": "Based at ENSIASD in Taroudant. Exam on 22 December.",
+    "ar": "منصب بالمدرسة الوطنية العليا للذكاء الاصطناعي وعلوم البيانات بتارودانت. المباراة يوم 22 دجنبر."
+   },
+   "url": "https://www.emploi-public.ma/fr/concours/details/539b1f9b-6b6a-4b01-b0ae-6f1d6584b27b",
+   "domaine": "enseignement"
+  }
+ ]
+}
