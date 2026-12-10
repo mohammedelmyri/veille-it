@@ -20,7 +20,7 @@
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta name="theme-color" content="#d0110a">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: le quotidien de veille d'un confrère DSI/RSSI : sobre, dense, qui donne envie de lire la suite
@@ -445,7 +445,7 @@ const fbw = i => { const t = i.t || ''; for (const [w, r] of KWB) if (r.test(t))
 const fb = i => `<span class="fbk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICO[i.c] || ICO.tech}</svg><b>${esc(fbw(i))}</b><i>${esc(i.s)}</i></span>`;
 const vis = (i, label) => {
   if (!PHOTOS) return '';
-  const img = /^(https:\/\/|(\.\.\/)?img\/)/i.test(i.i || '') ? `<img src="${esc(i.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-f="${esc(i.fi || '')}" data-c="${esc(i.fc || '')}" onload="var f=this.previousSibling;f&&f.classList&&f.classList.contains('fbk')&&f.remove()" onerror="vfb(this)"><span class="credit">Photo: ${esc(i.ic || i.s)}</span>` : '';
+  const img = /^(https:\/\/|\/img\/|(\.\.\/)?img\/)/i.test(i.i || '') ? `<img src="${esc(i.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-f="${esc(i.fi || '')}" data-c="${esc(i.fc || '')}" onload="var f=this.previousSibling;f&&f.classList&&f.classList.contains('fbk')&&f.remove()" onerror="vfb(this)"><span class="credit">Photo: ${esc(i.ic || i.s)}</span>` : '';
   return `<span class="vis c-${i.c}${img ? '' : ' nop'}">${fb(i)}${img}<span class="tagc">${esc(label || LBL[i.c])}</span></span>`;
 };
 const why = i => i.w ? `<dl class="why"><dt>Why it matters</dt><dd>${esc(i.w)}</dd>${i.q ? `<dt>Who is affected</dt><dd>${esc(i.q)}</dd>` : ''}${i.a ? `<dt>Recommended action</dt><dd>${esc(i.a)}</dd>` : ''}</dl>` : '';
@@ -480,7 +480,7 @@ const pickW = c => items.find(i => i.c === c && !used.has(i.id) && i.w) || pick(
 const ess = ['maroc', 'cyber', 'cyber', 'ia', 'tech'].map(c => take(pickW(c))).filter(Boolean).slice(0, 5);
 /* visuel toujours présent : photo de l'article, sinon visuel de marque (aplat de la rubrique + étoile khatam) */
 const visE = (i, big) => {
-  const ph = /^(https:\/\/|(\.\.\/)?img\/)/i.test(i.i || '') ? `<img src="${esc(i.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-f="${esc(i.fi || '')}" data-c="${esc(i.fc || '')}" onerror="vfb(this)"><span class="credit">Photo: ${esc(i.ic || i.s)}</span>` : '';
+  const ph = /^(https:\/\/|\/img\/|(\.\.\/)?img\/)/i.test(i.i || '') ? `<img src="${esc(i.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-f="${esc(i.fi || '')}" data-c="${esc(i.fc || '')}" onerror="vfb(this)"><span class="credit">Photo: ${esc(i.ic || i.s)}</span>` : '';
   return `<span class="vis">${art(Object.assign({}, i, { cl: LBL[i.c] }), big ? 640 : 400, big ? 360 : 225)}${ph}</span>`;
 };
 const why2 = i => i.w ? `<dl class="why2"><div><dt>Why it matters</dt><dd>${esc(i.w)}</dd></div>${i.q ? `<div><dt>Who is affected</dt><dd>${esc(i.q)}</dd></div>` : ''}${i.a ? `<div><dt>Recommended action</dt><dd>${esc(i.a)}</dd></div>` : ''}</dl>` : '';
