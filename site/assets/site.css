@@ -258,9 +258,15 @@ main.band:has(.ab-hero)::after{right:0;background-image:url("../img/apropos-fond
 .author,html[lang=ar] .author{padding:18px}.author::before,.author::after{display:none}
 @media(max-width:520px){.author,html[lang=ar] .author{padding:18px}}
 
-/* Grands écrans : colonne plus large (1440 px, 1600 px au-delà de 2100 px), 4 cartes par ligne sur l'accueil */
-@media(min-width:1560px){.wrap{max-width:1440px}.nav .wrap{max-width:calc(1440px + 10vw)}.lat .grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(min-width:2100px){.wrap{max-width:1600px}.nav .wrap{max-width:calc(1600px + 10vw)}}
+/* Grands écrans : photos pâles de Rabat (à gauche) et de Casablanca (à droite) dans les marges vides (sauf À propos, qui a son propre fond) */
+@media(min-width:1500px){body:not(:has(.ab-hero))::before,body:not(:has(.ab-hero))::after{content:"";position:fixed;top:0;bottom:0;z-index:-1;width:calc((100vw - 1240px)/2 - 24px);background-repeat:no-repeat;background-size:cover;pointer-events:none}
+body:not(:has(.ab-hero))::before{left:0;background-image:url("/img/fond-rabat.webp");background-position:50% 50%;-webkit-mask-image:linear-gradient(90deg,#000 55%,transparent);mask-image:linear-gradient(90deg,#000 55%,transparent)}
+body:not(:has(.ab-hero))::after{right:0;background-image:url("/img/fond-casablanca.webp");background-position:60% 50%;-webkit-mask-image:linear-gradient(270deg,#000 55%,transparent);mask-image:linear-gradient(270deg,#000 55%,transparent)}
+body:not(:has(.ab-hero)) footer .wrap::after{content:"Photos de fond : Rabat, Kasbah des Oudayas et tour Mohammed VI · Petar Milošević, CC BY-SA 4.0 ; Casablanca Finance City · Turdyfirst, CC BY-SA 4.0 · Wikimedia Commons";grid-column:1/-1;font-size:11px;opacity:.7}
+html[lang=en] body:not(:has(.ab-hero)) footer .wrap::after{content:"Background photos: Rabat, Kasbah of the Udayas and Mohammed VI Tower · Petar Milošević, CC BY-SA 4.0; Casablanca Finance City · Turdyfirst, CC BY-SA 4.0 · Wikimedia Commons"}
+html[lang=ar] body:not(:has(.ab-hero)) footer .wrap::after{content:"صور الخلفية: الرباط، قصبة الأوداية وبرج محمد السادس · Petar Milošević، CC BY-SA 4.0 ؛ القطب المالي للدار البيضاء · Turdyfirst، CC BY-SA 4.0 · ويكيميديا كومنز"}
+:root[data-theme=dark] body::before,:root[data-theme=dark] body::after{opacity:.08}}
+@media(min-width:1500px) and (prefers-color-scheme:dark){:root:not([data-theme=light]) body::before,:root:not([data-theme=light]) body::after{opacity:.08}}
 
 /* bandeaux photo (générés) */
 html[lang=fr] .ph-essentiel,html[lang=fr] .ph-maroc,html[lang=fr] .ph-cyber,html[lang=fr] .ph-ia,html[lang=fr] .ph-cloud,html[lang=fr] .ph-business,html[lang=fr] .ph-tech,html[lang=fr] .ph-agenda,html[lang=fr] .ph-alertes{position:relative;background-color:#10191e;background-image:linear-gradient(90deg,rgba(16,25,30,.94) 0,rgba(16,25,30,.72) 48%,rgba(16,25,30,.28) 100%),linear-gradient(0deg,rgba(16,25,30,.6),rgba(16,25,30,0) 55%),var(--ph);background-size:auto,auto,cover;background-position:0 0,0 0,var(--pp,50% 50%);background-repeat:no-repeat;border-bottom:0;padding-bottom:calc(clamp(26px,3.6vw,44px) + 12px)!important}
