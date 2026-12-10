@@ -27,7 +27,14 @@
 "src": "CERT-FR",
 "id": "CERTFR-2026-ALE-020",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"t_ar": "CERTFR-2026-ALE-020 - ثغرة في Microsoft ‎.NET",
+"r_ar": "تتيح ثغرة NemesIIS لمهاجم دون مصادقة تنفيذ شيفرة عن بعد على خادم Windows يشغّل ASP.NET، وأدلة المفهوم منشورة للعموم، ويرصد CERT-FR محاولات استغلال.",
+"prod_ar": "‎.NET Framework 3.5 والفروع من 4.6.2 إلى 4.8.1 (خوادم Windows التي تشغّل ASP.NET)",
+"ext_ar": "أدلة مفهوم منشورة ومحاولات استغلال مرصودة (CERT-FR، 9 دجنبر 2026).",
+"fixt_ar": "تصحيحات نشرتها Microsoft يوم 8 دجنبر 2026 (انظر نشرة الشركة).",
+"mit_ar": "تطبيق تصحيحات ‎.NET Framework، وإلا فأضيفوا في web.config الإعداد AppContextSwitchOverrides مع Switch.System.IO.UseLegacyPathHandling=false.",
+"st_ar": "الإصدار الأول يوم 9 دجنبر 2026"
 },
 {
 "src": "Fortinet",
@@ -55,7 +62,14 @@
 "ext_en": "Exploited in the wild on FortiManager according to Fortinet, which publishes indicators of compromise.",
 "fixt_en": "8.0.3 or 7.6.9 and later (7.4 and 7.2 not affected).",
 "mit_en": "Update; otherwise, restrict the admin interface to administrators' IPs (local-in, trusted hosts) or disable HTTP/HTTPS.",
-"st_en": "Published on 9 December 2026"
+"st_en": "Published on 9 December 2026",
+"t_ar": "FortiManager وFortiAnalyzer: تجاوز المصادقة مستغَلّ (FG-IR-26-290)",
+"r_ar": "تتيح ثغرة في المصادقة لمهاجم دون مصادقة تنفيذ شيفرة أو أوامر عبر طلبات HTTP(S) مزوّرة، وتفيد Fortinet بأنها مستغَلّة على FortiManager.",
+"prod_ar": "FortiManager وFortiAnalyzer (وCloud) من 8.0.1 إلى 8.0.2 و7.6.8",
+"ext_ar": "مستغَلّة فعليا على FortiManager حسب Fortinet، التي تنشر مؤشرات الاختراق.",
+"fixt_ar": "8.0.3 أو 7.6.9 وما بعدهما (7.4 و7.2 غير معنيين).",
+"mit_ar": "التحديث، وإلا فحصر واجهة الإدارة في عناوين IP الخاصة بالمسؤولين (local-in وtrusted hosts) أو تعطيل HTTP/HTTPS.",
+"st_ar": "نُشر يوم 9 دجنبر 2026"
 },
 {
 "src": "Fortinet",
@@ -83,7 +97,14 @@
 "ext_en": "No known exploitation according to Fortinet (found internally).",
 "fixt_en": "8.0.2, 7.6.8, 7.4.12 or 7.2.13 and later.",
 "mit_en": "Update: no workaround is offered.",
-"st_en": "Published on 9 December 2026"
+"st_en": "Published on 9 December 2026",
+"t_ar": "FortiManager وFortiAnalyzer: تنفيذ شيفرة دون مصادقة عبر clusterd ‏(FG-IR-26-295)",
+"r_ar": "يتيح اجتياز المجلدات في خدمة clusterd لمهاجم دون مصادقة تنفيذ شيفرة أو أوامر عبر حزم مزوّرة.",
+"prod_ar": "FortiManager وFortiAnalyzer (وCloud) من 8.0.0 إلى 8.0.1، ومن 7.6.0 إلى 7.6.7، ومن 7.4.0 إلى 7.4.11، ومن 7.2.0 إلى 7.2.12",
+"ext_ar": "لا يوجد استغلال معروف حسب Fortinet (اكتشاف داخلي).",
+"fixt_ar": "8.0.2 أو 7.6.8 أو 7.4.12 أو 7.2.13 وما بعدها.",
+"mit_ar": "التحديث: لا يوجد أي حل بديل.",
+"st_ar": "نُشر يوم 9 دجنبر 2026"
 },
 {
 "src": "CERT-FR (avis)",
@@ -117,7 +138,14 @@
 "mit_en": "Apply the Ivanti patches; restrict access to administration interfaces.",
 "st_en": "First version on 9 December 2026",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"t_ar": "Ivanti IT Service Management وVirtual Traffic Manager: تنفيذ شيفرة عن بعد (CERTFR-2026-AVI-1704)",
+"r_ar": "تتيح عدة ثغرات في Ivanti ITSM وVirtual Traffic Manager خصوصا تنفيذ شيفرة عشوائية عن بعد، وتجاوز السياسة الأمنية، وحقن SQL.",
+"prod_ar": "Ivanti ITSM Cloud 2026.3.x قبل 2026.3.1.3، وITSM On-Prem 2025.3 و2025.4 و2026.1 و2026.2 دون تصحيح نونبر 2026، وVirtual Traffic Manager قبل 22.9R7",
+"ext_ar": "لم يذكر CERT-FR أي استغلال.",
+"fixt_ar": "ITSM Cloud 2026.3.1.3، وITSM On-Prem: تصحيح نونبر 2026، وVTM 22.9R7.",
+"mit_ar": "تطبيق تصحيحات Ivanti، وحصر الولوج إلى واجهات الإدارة.",
+"st_ar": "الإصدار الأول يوم 9 دجنبر 2026"
 },
 {
 "src": "SAP",
@@ -146,7 +174,14 @@
 "ext_en": "No exploitation mentioned by SAP.",
 "fixt_en": "SAP Note 3847861 for Commerce Cloud; API Gateway 3.12.2 (advisory GHSA-5gqh-vj87-4rjh).",
 "mit_en": "Apply the December 2026 Patch Day notes.",
-"st_en": "Published on 8 December 2026"
+"st_en": "Published on 8 December 2026",
+"t_ar": "SAP Commerce Cloud وBTP Kyma API Gateway: ثغرتان بدرجة 10,0",
+"r_ar": "يصحّح Patch Day لشهر دجنبر غياب مراقبة الترخيص في SAP Commerce Cloud ‏(yForms) وتجاوزا للترخيص في API Gateway لـ SAP BTP Kyma، وكلتاهما بدرجة 10,0.",
+"prod_ar": "SAP Commerce Cloud COM_CLOUD 2211-JDK21 ‏(yForms)، وSAP BTP Kyma Runtime API Gateway 3.12.1 وما قبلها",
+"ext_ar": "لم تذكر SAP أي استغلال.",
+"fixt_ar": "نشرة SAP رقم 3847861 لـ Commerce Cloud، وAPI Gateway 3.12.2 (التنبيه GHSA-5gqh-vj87-4rjh).",
+"mit_ar": "تطبيق نشرات Patch Day لشهر دجنبر 2026.",
+"st_ar": "نُشر يوم 8 دجنبر 2026"
 },
 {
 "src": "WatchGuard",
@@ -174,7 +209,14 @@
 "ext_en": "No known exploitation according to WatchGuard.",
 "fixt_en": "Fireware OS 2026.5, 12.12.5 or 12.5.23 (T15/T35).",
 "mit_en": "Update Firebox appliances, starting with those using Mobile VPN with IKEv2.",
-"st_en": "Published on 8 December 2026"
+"st_en": "Published on 8 December 2026",
+"t_ar": "WatchGuard Fireware OS: تنفيذ شيفرة دون مصادقة عبر IKEv2 EAP-MSCHAPv2",
+"r_ar": "يتيح فيض في الذاكرة (heap) ضمن مصادقة IKEv2 EAP-MSCHAPv2 لمهاجم عن بعد دون مصادقة تنفيذ شيفرة عشوائية، إذا كانت خدمة Mobile VPN IKEv2 مع EAP-MSCHAPv2 مفعّلة.",
+"prod_ar": "Fireware OS من 2025.1 إلى ما قبل 2026.5، ومن 12.0 إلى ما قبل 12.12.5، وT15/T35: من 12.0 إلى ما قبل 12.5.23",
+"ext_ar": "لا يوجد استغلال معروف حسب WatchGuard.",
+"fixt_ar": "Fireware OS 2026.5 أو 12.12.5 أو 12.5.23 ‏(T15/T35).",
+"mit_ar": "تحديث أجهزة Firebox، بالأولوية تلك التي تستعمل Mobile VPN IKEv2.",
+"st_ar": "نُشر يوم 8 دجنبر 2026"
 },
 {
 "src": "WatchGuard",
@@ -202,7 +244,14 @@
 "ext_en": "No known exploitation according to WatchGuard.",
 "fixt_en": "WatchGuard System Manager 2026.5 and later.",
 "mit_en": "Update and do not expose the Management Server to the internet.",
-"st_en": "Published on 8 December 2026"
+"st_en": "Published on 8 December 2026",
+"t_ar": "WatchGuard System Manager: غياب المصادقة في Management Server",
+"r_ar": "يمكن لمهاجم عن بعد دون مصادقة قراءة معطيات إعدادات حساسة، أو تعديل إعدادات الخادم أو مخزن بيانات الاعتماد، عبر نقطة إدارة مكشوفة.",
+"prod_ar": "WatchGuard System Manager 12.0 وما بعده، قبل 2026.5",
+"ext_ar": "لا يوجد استغلال معروف حسب WatchGuard.",
+"fixt_ar": "WatchGuard System Manager 2026.5 وما بعده.",
+"mit_ar": "التحديث وعدم كشف Management Server على الإنترنت.",
+"st_ar": "نُشر يوم 8 دجنبر 2026"
 },
 {
 "id": "KEV:CVE-2026-145693",
@@ -255,7 +304,14 @@
 "ext_en": "Actively exploited according to Microsoft (CERT-FR, 7 December 2026).",
 "fixt_en": "No patch yet: Microsoft says one will be released soon.",
 "mit_en": "Check with the HealthChecker script that the Exchange Emergency Mitigation Service (EEMS) is active; apply the manual procedure on disconnected servers.",
-"st_en": "First version on 7 December 2026"
+"st_en": "First version on 7 December 2026",
+"t_ar": "CERTFR-2026-ALE-019 - ثغرة في Microsoft Exchange Server Subscription Edition RTM",
+"r_ar": "تتيح ثغرة XSS في Outlook Web Access لمهاجم دون مصادقة حقن شيفرة عبر رسالة إلكترونية مفخَّخة، وتفيد Microsoft بأنها مستغَلّة فعليا.",
+"prod_ar": "Exchange Server Subscription Edition RTM (وكذلك Exchange 2016 و2019 خارج الدعم)",
+"ext_ar": "مستغَلّة فعليا حسب Microsoft ‏(CERT-FR، 7 دجنبر 2026).",
+"fixt_ar": "لا يوجد تصحيح إلى حدود الآن، وتعلن Microsoft عن نشره قريبا.",
+"mit_ar": "تحققوا بواسطة سكريبت HealthChecker من أن خدمة التخفيف الاستعجالي لـ Exchange ‏(EEMS) مفعّلة، وطبّقوا الإجراء اليدوي على الخوادم غير المتصلة.",
+"st_ar": "الإصدار الأول يوم 7 دجنبر 2026"
 },
 {
 "id": "KEV:CVE-2026-139934",
@@ -390,7 +446,14 @@
 "ext_en": "Actively exploited according to Mitel (update of 3 December 2026).",
 "fixt_en": "No patch yet: expected for MiCollab 10.3.x and MiVoice Business SVI.",
 "mit_en": "Restrict access to the Audio, Web and Video Conferencing component, apply Mitel hardening KB000129466 and block IP 204.76.203.204.",
-"st_en": "Updated on 3 December 2026"
+"st_en": "Updated on 3 December 2026",
+"t_ar": "CERTFR-2026-ALE-018 - ثغرات متعددة في Mitel MiCollab وMiVoice Business Solution Virtual Instance",
+"r_ar": "ثغرات حرجة دون معرّف CVE مستغَلّة فعليا، وحُيّن التنبيه يوم 3 دجنبر.",
+"prod_ar": "MiCollab 10.3.0.18 وما قبلها، وMiVoice Business Solution Virtual Instance R2.1.0.9-2 وما قبلها",
+"ext_ar": "مستغَلّة فعليا حسب Mitel (تحيين 3 دجنبر 2026).",
+"fixt_ar": "لا يوجد تصحيح بعد، والنشر مرتقب لـ MiCollab 10.3.x وMiVoice Business SVI.",
+"mit_ar": "حصر الولوج إلى مكوّن Audio, Web and Video Conferencing، وتطبيق التقوية Mitel KB000129466، وحظر عنوان IP ‏204.76.203.204.",
+"st_ar": "تحيين يوم 3 دجنبر 2026"
 },
 {
 "id": "KEV:CVE-2026-125160",
@@ -1146,7 +1209,14 @@
 "ext_en": "Public proof of concept for CVE-2026-123007; no active exploitation reported.",
 "fixt_en": "Yes: NGINX 1.31.9 / 1.30.7, NGINX Plus 3.7.3.0.1 / 37.0.8.1 (F5 K000163926, K000163928).",
 "mit_en": "Until patched, turn off HTTP/2 (directive \"http2 off;\").",
-"st_en": "Alert closed"
+"st_en": "Alert closed",
+"t_ar": "CERTFR-2026-ALE-017 - ثغرات متعددة في F5 NGINX",
+"r_ar": "تتيح الثغرتان CVE-2026-123633 وCVE-2026-123007 تنفيذ شيفرة عن بعد دون مصادقة عبر HTTP/2.",
+"prod_ar": "NGINX Open Source قبل 1.30.7، و1.31.x قبل 1.31.9، وNGINX Plus من 3.1 إلى 3.2 قبل 3.7.3.0.1، و3.7.x قبل 37.0.8.1",
+"ext_ar": "دليل مفهوم منشور للثغرة CVE-2026-123007، ولم يُبلَّغ عن استغلال فعلي.",
+"fixt_ar": "نعم: NGINX 1.31.9 / 1.30.7، وNGINX Plus 3.7.3.0.1 / 37.0.8.1 ‏(F5 K000163926 وK000163928).",
+"mit_ar": "في انتظار التصحيح، عطّلوا HTTP/2 (التوجيه «http2 off;»).",
+"st_ar": "تنبيه مغلق"
 },
 {
 "t": "CERTFR-2026-ALE-016 - Vulnérabilité dans Oracle Java SE",
@@ -1173,7 +1243,14 @@
 "ext_en": "Not specified by CERT-FR.",
 "fixt_en": "Yes: Oracle security bulletin of 17 November 2026.",
 "mit_en": "Apply the patch; until then, start the JVM with -XX:-UseBASE64Intrinsics or -XX:UseAVX=2.",
-"st_en": "Alert closed"
+"st_en": "Alert closed",
+"t_ar": "CERTFR-2026-ALE-016 - ثغرة في Oracle Java SE",
+"r_ar": "قد تتيح ثغرة java4shell ‏(CVE-2026-114938) في مفكّك Base64 لـ OpenJDK تنفيذ شيفرة عشوائية.",
+"prod_ar": "Oracle Java SE 8u511 و17.0.21 و21.0.13 و25.0.5 و27.0.1، وGraalVM for JDK 17 و21، وGraalVM EE 21.3.20",
+"ext_ar": "لم يحددها CERT-FR.",
+"fixt_ar": "نعم: النشرة الأمنية لـ Oracle بتاريخ 17 نونبر 2026.",
+"mit_ar": "تطبيق التصحيح، وفي انتظار ذلك تشغيل JVM بالخيار ‎-XX:-UseBASE64Intrinsics أو ‎-XX:UseAVX=2.",
+"st_ar": "تنبيه مغلق"
 },
 {
 "id": "KEV:CVE-2026-115731",
@@ -1219,7 +1296,11 @@
 "t_en": "Critical vulnerability affecting Oracle Java (AL26-029)",
 "r_en": "The Canadian Centre for Cyber Security published an alert on a critical Oracle Java vulnerability; Palo Alto Networks gives it a score of 9.2 in its impact analysis.",
 "prod_en": "Oracle Java",
-"mit_en": "Inventory your Java environments and apply Oracle's update."
+"mit_en": "Inventory your Java environments and apply Oracle's update.",
+"t_ar": "ثغرة حرجة تمسّ Oracle Java ‏(AL26-029)",
+"r_ar": "نشر المركز الكندي للأمن السيبراني تنبيها بشأن ثغرة حرجة في Oracle Java، وتمنحها Palo Alto Networks درجة 9,2 في تحليلها للأثر.",
+"prod_ar": "Oracle Java",
+"mit_ar": "جرد بيئات Java وتطبيق تحديث Oracle."
 },
 {
 "src": "Fortinet",
@@ -1246,7 +1327,14 @@
 "ext_en": "No known exploitation according to Fortinet.",
 "fixt_en": "FortiOS 8.0.1, 7.6.8, 7.4.13, 7.2.14 or later.",
 "mit_en": "Update FortiOS; until then, turn on HA authentication and encryption and isolate the HA link.",
-"st_en": "Updated on 16 November 2026"
+"st_en": "Updated on 16 November 2026",
+"t_ar": "FortiOS: تنفيذ أوامر دون مصادقة عبر خاصية التوفر العالي (FG-IR-26-273)",
+"r_ar": "يمكن لمهاجم موجود في مقطع الشبكة الخاص بالتوفر العالي (HA) تنفيذ أوامر دون مصادقة على FortiOS.",
+"prod_ar": "FortiOS 8.0.0، ومن 7.6.0 إلى 7.6.7، ومن 7.4.0 إلى 7.4.12، ومن 7.2.0 إلى 7.2.13",
+"ext_ar": "لا يوجد استغلال معروف حسب Fortinet.",
+"fixt_ar": "FortiOS 8.0.1 أو 7.6.8 أو 7.4.13 أو 7.2.14 أو ما بعدها.",
+"mit_ar": "تحديث FortiOS، وفي انتظار ذلك تفعيل المصادقة والتشفير في HA وعزل رابط HA.",
+"st_ar": "تحيين يوم 16 نونبر 2026"
 },
 {
 "id": "KEV:CVE-2026-114713",
@@ -1325,7 +1413,14 @@
 "ext_en": "No known exploitation according to Fortinet.",
 "fixt_en": "FortiOS 8.0.2, 7.6.8, 7.4.13, 7.2.14 or later; FortiSASE 26.3.2.",
 "mit_en": "Update FortiOS; an IPS virtual patch (FG-VD-62507.0day) is available in the meantime.",
-"st_en": "Updated on 13 November 2026"
+"st_en": "Updated on 13 November 2026",
+"t_ar": "FortiOS وFortiSASE: ثغرة حرجة ناتجة عن اقتطاع رقمي (FG-IR-26-268)",
+"r_ar": "تصنّف Fortinet خطأ الاقتطاع الرقمي هذا على أنه حرج (CVSS 9,6) في FortiOS وFortiSASE.",
+"prod_ar": "FortiOS من 8.0.0 إلى 8.0.1، ومن 7.6.0 إلى 7.6.7، ومن 7.4.0 إلى 7.4.12، ومن 7.2.0 إلى 7.2.13، وFortiSASE من 25.1 إلى 26.3.1",
+"ext_ar": "لا يوجد استغلال معروف حسب Fortinet.",
+"fixt_ar": "FortiOS 8.0.2 أو 7.6.8 أو 7.4.13 أو 7.2.14 أو ما بعدها، وFortiSASE 26.3.2.",
+"mit_ar": "تحديث FortiOS، وتتوفر رقعة افتراضية IPS ‏(FG-VD-62507.0day) في انتظار ذلك.",
+"st_ar": "تحيين يوم 13 نونبر 2026"
 },
 {
 "id": "KEV:CVE-2026-124194",
@@ -1612,7 +1707,14 @@
 "ext_en": "None reported; \"trivial to exploit\" if the conditions are met.",
 "fixt_en": "Yes: OpenSSH 10.6p2.",
 "mit_en": "Otherwise, turn off password authentication (or the service), then restart sshd.",
-"st_en": "Alert closed"
+"st_en": "Alert closed",
+"t_ar": "CERTFR-2026-ALE-015 - [تحيين] ثغرة في OpenSSH",
+"r_ar": "CVE-2026-123158: طبّقوا التصحيح أو عدّلوا الإعدادات.",
+"prod_ar": "OpenSSH قبل 10.6p2، على Linux مع musl، المترجَم دون PAM أو مع تعطيل PAM",
+"ext_ar": "لم يُبلَّغ عنها، وهي «سهلة الاستغلال» إذا توفرت الشروط.",
+"fixt_ar": "نعم: OpenSSH 10.6p2.",
+"mit_ar": "وإلا فعطّلوا المصادقة بكلمة المرور (أو الخدمة)، ثم أعيدوا تشغيل sshd.",
+"st_ar": "تنبيه مغلق"
 }
 ],
 "cvecache": {
