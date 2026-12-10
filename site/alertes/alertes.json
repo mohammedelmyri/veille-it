@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-10T05:01:47Z",
+"generated": "2026-12-10T12:46:24Z",
 "about": "Historique des alertes de sécurité de Veille IT Maroc (45 jours).",
 "entries": [
 {
@@ -117,6 +117,162 @@
 "mit_en": "Apply the Ivanti patches; restrict access to administration interfaces.",
 "st_en": "First version on 9 December 2026",
 "cvss": "9,8 (CVSS 3.1)",
+"cvss_src": "cve.org"
+},
+{
+"id": "KEV:CVE-2026-23871",
+"src": "CISA KEV",
+"cve": [
+"CVE-2026-23871"
+],
+"u": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871",
+"t": "Meta Platforms WhatsApp : validation d'entrée incorrecte",
+"auto": false,
+"en": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+"vname": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+"d": "2026-12-09",
+"prod": "Meta Platforms WhatsApp",
+"vendor": "Meta Platforms",
+"product": "WhatsApp",
+"ex": "active",
+"ext": "Exploitation active confirmée par la CISA (ajout au catalogue KEV le 9 décembre 2026).",
+"kev": "2026-12-09",
+"due": "2026-12-23",
+"rw": false,
+"mit": "Appliquer le correctif ou les mesures de l'éditeur sans attendre ; à défaut, retirer le produit d'Internet ou cesser de l'utiliser.",
+"pu": "https://www.whatsapp.com/security/advisories/2026",
+"r": "Une validation d'entrée incorrecte pouvait amener l'appareil ciblé à révéler son adresse IP à un attaquant qui envoyait un média depuis une URL qu'il contrôle, lors de l'affichage d'un message de réponse à une publicité Click to WhatsApp forgé.",
+"cvss": "3,5 (CVSS 3.1)",
+"cvss_src": "cve.org"
+},
+{
+"id": "KEV:CVE-2026-52910",
+"src": "CISA KEV",
+"cve": [
+"CVE-2026-52910"
+],
+"u": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52910",
+"t": "Linux Kernel : situation de compétition dans BPF reuseport",
+"auto": false,
+"en": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+"vname": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+"d": "2026-12-09",
+"prod": "Linux Kernel",
+"vendor": "Linux",
+"product": "Kernel",
+"ex": "active",
+"ext": "Exploitation active confirmée par la CISA (ajout au catalogue KEV le 9 décembre 2026).",
+"kev": "2026-12-09",
+"due": "2026-12-12",
+"rw": false,
+"mit": "Appliquer le correctif ou les mesures de l'éditeur sans attendre ; à défaut, retirer le produit d'Internet ou cesser de l'utiliser.",
+"pu": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb",
+"r": "Une situation de compétition dans le mécanisme BPF reuseport peut entraîner une utilisation après libération et une corruption mémoire, permettant à un attaquant local d'élever ses privilèges, potentiellement jusqu'à root.",
+"cvss": "7,8 (CVSS 3.1)",
+"cvss_src": "cve.org"
+},
+{
+"id": "KEV:CVE-2026-142748",
+"src": "CISA KEV",
+"cve": [
+"CVE-2026-142748"
+],
+"u": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748",
+"t": "Microsoft .NET Framework : injection de code",
+"auto": false,
+"en": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+"vname": "Microsoft .NET Framework Code Injection Vulnerability",
+"d": "2026-12-09",
+"prod": "Microsoft .NET Framework",
+"vendor": "Microsoft",
+"product": ".NET Framework",
+"ex": "active",
+"ext": "Exploitation active confirmée par la CISA (ajout au catalogue KEV le 9 décembre 2026).",
+"kev": "2026-12-09",
+"due": "2026-12-12",
+"rw": false,
+"mit": "Appliquer le correctif ou les mesures de l'éditeur sans attendre ; à défaut, retirer le produit d'Internet ou cesser de l'utiliser.",
+"pu": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+"r": "Une injection de code dans le pipeline de compilation dynamique d'ASP.NET permet à un attaquant non authentifié d'exécuter du code arbitraire via un chemin de requête HTTP forgé traité par une application affectée.",
+"cvss": "9,8 (CVSS 3.1)",
+"cvss_src": "cve.org"
+},
+{
+"id": "KEV:CVE-2026-145717",
+"src": "CISA KEV",
+"cve": [
+"CVE-2026-145717"
+],
+"u": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717",
+"t": "F5 BIG-IP APM : injection de code évalué dynamiquement",
+"auto": false,
+"en": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+"vname": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+"d": "2026-12-09",
+"prod": "F5 BIG-IP APM",
+"vendor": "F5",
+"product": "BIG-IP APM",
+"ex": "active",
+"ext": "Exploitation active confirmée par la CISA (ajout au catalogue KEV le 9 décembre 2026).",
+"kev": "2026-12-09",
+"due": "2026-12-12",
+"rw": false,
+"mit": "Appliquer le correctif ou les mesures de l'éditeur sans attendre ; à défaut, retirer le produit d'Internet ou cesser de l'utiliser.",
+"pu": "https://my.f5.com/manage/s/article/K000163963",
+"r": "Lorsque APM est provisionné avec un profil VDI, un attaquant distant non authentifié peut envoyer des requêtes forgées amenant le TMM à exécuter du code fourni par l'attaquant.",
+"cvss": "9,8 (CVSS 3.1)",
+"cvss_src": "cve.org"
+},
+{
+"id": "KEV:CVE-2026-144435",
+"src": "CISA KEV",
+"cve": [
+"CVE-2026-144435"
+],
+"u": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144435",
+"t": "F5 AI Guardrails et AI Red Team : falsification de requête côté serveur (SSRF)",
+"auto": false,
+"en": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+"vname": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+"d": "2026-12-09",
+"prod": "F5 AI Guardrails and Red Team",
+"vendor": "F5",
+"product": "AI Guardrails and Red Team",
+"ex": "active",
+"ext": "Exploitation active confirmée par la CISA (ajout au catalogue KEV le 9 décembre 2026).",
+"kev": "2026-12-09",
+"due": "2026-12-23",
+"rw": false,
+"mit": "Appliquer le correctif ou les mesures de l'éditeur sans attendre ; à défaut, retirer le produit d'Internet ou cesser de l'utiliser.",
+"pu": "https://my.f5.com/manage/s/article/K000163962",
+"r": "Avec le paramètre non par défaut CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL activé, un attaquant authentifié disposant de droits d'administration élevés peut amener le système à envoyer des requêtes HTTP vers des services du réseau local.",
+"cvss": "6,5 (CVSS 3.1)",
+"cvss_src": "cve.org"
+},
+{
+"id": "KEV:CVE-2026-131530",
+"src": "CISA KEV",
+"cve": [
+"CVE-2026-131530"
+],
+"u": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131530",
+"t": "Cisco Secure Email Gateway : injection de code dans AsyncOS",
+"auto": false,
+"en": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+"vname": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+"d": "2026-12-09",
+"prod": "Cisco Secure Email Gateway",
+"vendor": "Cisco",
+"product": "Secure Email Gateway",
+"ex": "active",
+"ext": "Exploitation active confirmée par la CISA (ajout au catalogue KEV le 9 décembre 2026).",
+"kev": "2026-12-09",
+"due": "2026-12-12",
+"rw": false,
+"mit": "Appliquer le correctif ou les mesures de l'éditeur sans attendre ; à défaut, retirer le produit d'Internet ou cesser de l'utiliser.",
+"pu": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+"r": "Une injection de code dans l'analyse des en-têtes de courriels du moteur antispam d'AsyncOS permet à un attaquant distant non authentifié d'envoyer un courriel forgé menant à l'exécution de commandes avec les droits root.",
+"cvss": "6,5 (CVSS 3.1)",
 "cvss_src": "cve.org"
 },
 {
@@ -1934,6 +2090,31 @@
 "CVE-2026-142511": {
 "cvss": "9,9 (CVSS 4.0)",
 "ssvc": "",
+"at": "2026-12-10"
+},
+"CVE-2026-23871": {
+"cvss": "3,5 (CVSS 3.1)",
+"ssvc": "active",
+"at": "2026-12-10"
+},
+"CVE-2026-52910": {
+"cvss": "7,8 (CVSS 3.1)",
+"ssvc": "active",
+"at": "2026-12-10"
+},
+"CVE-2026-145717": {
+"cvss": "9,8 (CVSS 3.1)",
+"ssvc": "active",
+"at": "2026-12-10"
+},
+"CVE-2026-144435": {
+"cvss": "6,5 (CVSS 3.1)",
+"ssvc": "active",
+"at": "2026-12-10"
+},
+"CVE-2026-131530": {
+"cvss": "6,5 (CVSS 3.1)",
+"ssvc": "active",
 "at": "2026-12-10"
 }
 }
