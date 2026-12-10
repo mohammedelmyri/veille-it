@@ -27,7 +27,14 @@
 "src": "CERT-FR",
 "id": "CERTFR-2026-ALE-020",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"t_ar": "CERTFR-2026-ALE-020 - ثغرة في Microsoft ‎.NET",
+"r_ar": "تتيح ثغرة NemesIIS لمهاجم دون مصادقة تنفيذ شيفرة عن بعد على خادم Windows يشغّل ASP.NET، وأدلة المفهوم منشورة للعموم، ويرصد CERT-FR محاولات استغلال.",
+"prod_ar": "‎.NET Framework 3.5 والفروع من 4.6.2 إلى 4.8.1 (خوادم Windows التي تشغّل ASP.NET)",
+"ext_ar": "أدلة مفهوم منشورة ومحاولات استغلال مرصودة (CERT-FR، 9 دجنبر 2026).",
+"fixt_ar": "تصحيحات نشرتها Microsoft يوم 8 دجنبر 2026 (انظر نشرة الشركة).",
+"mit_ar": "تطبيق تصحيحات ‎.NET Framework، وإلا فأضيفوا في web.config الإعداد AppContextSwitchOverrides مع Switch.System.IO.UseLegacyPathHandling=false.",
+"st_ar": "الإصدار الأول يوم 9 دجنبر 2026"
 },
 {
 "src": "Fortinet",
@@ -55,7 +62,14 @@
 "ext_en": "Exploited in the wild on FortiManager according to Fortinet, which publishes indicators of compromise.",
 "fixt_en": "8.0.3 or 7.6.9 and later (7.4 and 7.2 not affected).",
 "mit_en": "Update; otherwise, restrict the admin interface to administrators' IPs (local-in, trusted hosts) or disable HTTP/HTTPS.",
-"st_en": "Published on 9 December 2026"
+"st_en": "Published on 9 December 2026",
+"t_ar": "FortiManager وFortiAnalyzer: تجاوز المصادقة مستغَلّ (FG-IR-26-290)",
+"r_ar": "تتيح ثغرة في المصادقة لمهاجم دون مصادقة تنفيذ شيفرة أو أوامر عبر طلبات HTTP(S) مزوّرة، وتفيد Fortinet بأنها مستغَلّة على FortiManager.",
+"prod_ar": "FortiManager وFortiAnalyzer (وCloud) من 8.0.1 إلى 8.0.2 و7.6.8",
+"ext_ar": "مستغَلّة فعليا على FortiManager حسب Fortinet، التي تنشر مؤشرات الاختراق.",
+"fixt_ar": "8.0.3 أو 7.6.9 وما بعدهما (7.4 و7.2 غير معنيين).",
+"mit_ar": "التحديث، وإلا فحصر واجهة الإدارة في عناوين IP الخاصة بالمسؤولين (local-in وtrusted hosts) أو تعطيل HTTP/HTTPS.",
+"st_ar": "نُشر يوم 9 دجنبر 2026"
 },
 {
 "src": "Fortinet",
@@ -83,7 +97,14 @@
 "ext_en": "No known exploitation according to Fortinet (found internally).",
 "fixt_en": "8.0.2, 7.6.8, 7.4.12 or 7.2.13 and later.",
 "mit_en": "Update: no workaround is offered.",
-"st_en": "Published on 9 December 2026"
+"st_en": "Published on 9 December 2026",
+"t_ar": "FortiManager وFortiAnalyzer: تنفيذ شيفرة دون مصادقة عبر clusterd ‏(FG-IR-26-295)",
+"r_ar": "يتيح اجتياز المجلدات في خدمة clusterd لمهاجم دون مصادقة تنفيذ شيفرة أو أوامر عبر حزم مزوّرة.",
+"prod_ar": "FortiManager وFortiAnalyzer (وCloud) من 8.0.0 إلى 8.0.1، ومن 7.6.0 إلى 7.6.7، ومن 7.4.0 إلى 7.4.11، ومن 7.2.0 إلى 7.2.12",
+"ext_ar": "لا يوجد استغلال معروف حسب Fortinet (اكتشاف داخلي).",
+"fixt_ar": "8.0.2 أو 7.6.8 أو 7.4.12 أو 7.2.13 وما بعدها.",
+"mit_ar": "التحديث: لا يوجد أي حل بديل.",
+"st_ar": "نُشر يوم 9 دجنبر 2026"
 },
 {
 "src": "CERT-FR (avis)",
@@ -117,7 +138,14 @@
 "mit_en": "Apply the Ivanti patches; restrict access to administration interfaces.",
 "st_en": "First version on 9 December 2026",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"t_ar": "Ivanti IT Service Management وVirtual Traffic Manager: تنفيذ شيفرة عن بعد (CERTFR-2026-AVI-1704)",
+"r_ar": "تتيح عدة ثغرات في Ivanti ITSM وVirtual Traffic Manager خصوصا تنفيذ شيفرة عشوائية عن بعد، وتجاوز السياسة الأمنية، وحقن SQL.",
+"prod_ar": "Ivanti ITSM Cloud 2026.3.x قبل 2026.3.1.3، وITSM On-Prem 2025.3 و2025.4 و2026.1 و2026.2 دون تصحيح نونبر 2026، وVirtual Traffic Manager قبل 22.9R7",
+"ext_ar": "لم يذكر CERT-FR أي استغلال.",
+"fixt_ar": "ITSM Cloud 2026.3.1.3، وITSM On-Prem: تصحيح نونبر 2026، وVTM 22.9R7.",
+"mit_ar": "تطبيق تصحيحات Ivanti، وحصر الولوج إلى واجهات الإدارة.",
+"st_ar": "الإصدار الأول يوم 9 دجنبر 2026"
 },
 {
 "id": "KEV:CVE-2026-23871",
@@ -143,7 +171,12 @@
 "pu": "https://www.whatsapp.com/security/advisories/2026",
 "r": "Une validation d'entrée incorrecte pouvait amener l'appareil ciblé à révéler son adresse IP à un attaquant qui envoyait un média depuis une URL qu'il contrôle, lors de l'affichage d'un message de réponse à une publicité Click to WhatsApp forgé.",
 "cvss": "3,5 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-20"
+],
+"t_ar": "Meta Platforms WhatsApp: تحقق غير سليم من المدخلات",
+"r_ar": "كان تحقق غير سليم من المدخلات قد يدفع الجهاز المستهدف إلى كشف عنوان IP الخاص به لمهاجم يرسل وسائط من عنوان URL يتحكم فيه، عند عرض رسالة رد على إعلان Click to WhatsApp مزوَّر."
 },
 {
 "id": "KEV:CVE-2026-52910",
@@ -169,7 +202,12 @@
 "pu": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb",
 "r": "Une situation de compétition dans le mécanisme BPF reuseport peut entraîner une utilisation après libération et une corruption mémoire, permettant à un attaquant local d'élever ses privilèges, potentiellement jusqu'à root.",
 "cvss": "7,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-362"
+],
+"t_ar": "Linux Kernel: حالة تسابق في BPF reuseport",
+"r_ar": "قد تؤدي حالة تسابق في آلية BPF reuseport إلى استعمال الذاكرة بعد تحريرها وإلى إفساد الذاكرة، ما يتيح لمهاجم محلي رفع صلاحياته، وربما حتى root."
 },
 {
 "id": "KEV:CVE-2026-142748",
@@ -195,7 +233,12 @@
 "pu": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
 "r": "Une injection de code dans le pipeline de compilation dynamique d'ASP.NET permet à un attaquant non authentifié d'exécuter du code arbitraire via un chemin de requête HTTP forgé traité par une application affectée.",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-94"
+],
+"t_ar": "Microsoft ‎.NET Framework: حقن شيفرة",
+"r_ar": "يتيح حقن شيفرة في مسار الترجمة الديناميكية لـ ASP.NET لمهاجم دون مصادقة تنفيذ شيفرة عشوائية عبر مسار طلب HTTP مزوَّر يعالجه تطبيق متأثر."
 },
 {
 "id": "KEV:CVE-2026-145717",
@@ -221,7 +264,12 @@
 "pu": "https://my.f5.com/manage/s/article/K000163963",
 "r": "Lorsque APM est provisionné avec un profil VDI, un attaquant distant non authentifié peut envoyer des requêtes forgées amenant le TMM à exécuter du code fourni par l'attaquant.",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-95"
+],
+"t_ar": "F5 BIG-IP APM: حقن شيفرة تُقيَّم ديناميكيا",
+"r_ar": "عندما يكون APM مهيَّأ بملف VDI، يمكن لمهاجم عن بعد دون مصادقة إرسال طلبات مزوَّرة تدفع TMM إلى تنفيذ شيفرة يقدمها المهاجم."
 },
 {
 "id": "KEV:CVE-2026-144435",
@@ -247,7 +295,12 @@
 "pu": "https://my.f5.com/manage/s/article/K000163962",
 "r": "Avec le paramètre non par défaut CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL activé, un attaquant authentifié disposant de droits d'administration élevés peut amener le système à envoyer des requêtes HTTP vers des services du réseau local.",
 "cvss": "6,5 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-918"
+],
+"t_ar": "F5 AI Guardrails وAI Red Team: تزوير الطلبات من جهة الخادم (SSRF)",
+"r_ar": "عند تفعيل الإعداد غير الافتراضي CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL، يمكن لمهاجم مصادَق عليه يملك صلاحيات إدارة مرتفعة دفع النظام إلى إرسال طلبات HTTP نحو خدمات الشبكة المحلية."
 },
 {
 "id": "KEV:CVE-2026-131530",
@@ -273,7 +326,12 @@
 "pu": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
 "r": "Une injection de code dans l'analyse des en-têtes de courriels du moteur antispam d'AsyncOS permet à un attaquant distant non authentifié d'envoyer un courriel forgé menant à l'exécution de commandes avec les droits root.",
 "cvss": "6,5 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-95"
+],
+"t_ar": "Cisco Secure Email Gateway: حقن شيفرة في AsyncOS",
+"r_ar": "يتيح حقن شيفرة في تحليل ترويسات الرسائل الإلكترونية لمحرك مكافحة الرسائل المزعجة في AsyncOS لمهاجم عن بعد دون مصادقة إرسال رسالة مزوَّرة تؤدي إلى تنفيذ أوامر بصلاحيات root."
 },
 {
 "src": "SAP",
@@ -302,7 +360,14 @@
 "ext_en": "No exploitation mentioned by SAP.",
 "fixt_en": "SAP Note 3847861 for Commerce Cloud; API Gateway 3.12.2 (advisory GHSA-5gqh-vj87-4rjh).",
 "mit_en": "Apply the December 2026 Patch Day notes.",
-"st_en": "Published on 8 December 2026"
+"st_en": "Published on 8 December 2026",
+"t_ar": "SAP Commerce Cloud وBTP Kyma API Gateway: ثغرتان بدرجة 10,0",
+"r_ar": "يصحّح Patch Day لشهر دجنبر غياب مراقبة الترخيص في SAP Commerce Cloud ‏(yForms) وتجاوزا للترخيص في API Gateway لـ SAP BTP Kyma، وكلتاهما بدرجة 10,0.",
+"prod_ar": "SAP Commerce Cloud COM_CLOUD 2211-JDK21 ‏(yForms)، وSAP BTP Kyma Runtime API Gateway 3.12.1 وما قبلها",
+"ext_ar": "لم تذكر SAP أي استغلال.",
+"fixt_ar": "نشرة SAP رقم 3847861 لـ Commerce Cloud، وAPI Gateway 3.12.2 (التنبيه GHSA-5gqh-vj87-4rjh).",
+"mit_ar": "تطبيق نشرات Patch Day لشهر دجنبر 2026.",
+"st_ar": "نُشر يوم 8 دجنبر 2026"
 },
 {
 "src": "WatchGuard",
@@ -330,7 +395,14 @@
 "ext_en": "No known exploitation according to WatchGuard.",
 "fixt_en": "Fireware OS 2026.5, 12.12.5 or 12.5.23 (T15/T35).",
 "mit_en": "Update Firebox appliances, starting with those using Mobile VPN with IKEv2.",
-"st_en": "Published on 8 December 2026"
+"st_en": "Published on 8 December 2026",
+"t_ar": "WatchGuard Fireware OS: تنفيذ شيفرة دون مصادقة عبر IKEv2 EAP-MSCHAPv2",
+"r_ar": "يتيح فيض في الذاكرة (heap) ضمن مصادقة IKEv2 EAP-MSCHAPv2 لمهاجم عن بعد دون مصادقة تنفيذ شيفرة عشوائية، إذا كانت خدمة Mobile VPN IKEv2 مع EAP-MSCHAPv2 مفعّلة.",
+"prod_ar": "Fireware OS من 2025.1 إلى ما قبل 2026.5، ومن 12.0 إلى ما قبل 12.12.5، وT15/T35: من 12.0 إلى ما قبل 12.5.23",
+"ext_ar": "لا يوجد استغلال معروف حسب WatchGuard.",
+"fixt_ar": "Fireware OS 2026.5 أو 12.12.5 أو 12.5.23 ‏(T15/T35).",
+"mit_ar": "تحديث أجهزة Firebox، بالأولوية تلك التي تستعمل Mobile VPN IKEv2.",
+"st_ar": "نُشر يوم 8 دجنبر 2026"
 },
 {
 "src": "WatchGuard",
@@ -358,7 +430,14 @@
 "ext_en": "No known exploitation according to WatchGuard.",
 "fixt_en": "WatchGuard System Manager 2026.5 and later.",
 "mit_en": "Update and do not expose the Management Server to the internet.",
-"st_en": "Published on 8 December 2026"
+"st_en": "Published on 8 December 2026",
+"t_ar": "WatchGuard System Manager: غياب المصادقة في Management Server",
+"r_ar": "يمكن لمهاجم عن بعد دون مصادقة قراءة معطيات إعدادات حساسة، أو تعديل إعدادات الخادم أو مخزن بيانات الاعتماد، عبر نقطة إدارة مكشوفة.",
+"prod_ar": "WatchGuard System Manager 12.0 وما بعده، قبل 2026.5",
+"ext_ar": "لا يوجد استغلال معروف حسب WatchGuard.",
+"fixt_ar": "WatchGuard System Manager 2026.5 وما بعده.",
+"mit_ar": "التحديث وعدم كشف Management Server على الإنترنت.",
+"st_ar": "نُشر يوم 8 دجنبر 2026"
 },
 {
 "id": "KEV:CVE-2026-145693",
@@ -384,7 +463,10 @@
 "pu": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
 "r": "Un courriel piégé, ouvert dans OWA, exécute du script dans la session de l'utilisateur : l'attaquant, non authentifié, peut lire ou envoyer des messages à sa place.",
 "cvss": "9,3 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-79"
+]
 },
 {
 "t": "CERTFR-2026-ALE-019 - Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM",
@@ -411,7 +493,14 @@
 "ext_en": "Actively exploited according to Microsoft (CERT-FR, 7 December 2026).",
 "fixt_en": "No patch yet: Microsoft says one will be released soon.",
 "mit_en": "Check with the HealthChecker script that the Exchange Emergency Mitigation Service (EEMS) is active; apply the manual procedure on disconnected servers.",
-"st_en": "First version on 7 December 2026"
+"st_en": "First version on 7 December 2026",
+"t_ar": "CERTFR-2026-ALE-019 - ثغرة في Microsoft Exchange Server Subscription Edition RTM",
+"r_ar": "تتيح ثغرة XSS في Outlook Web Access لمهاجم دون مصادقة حقن شيفرة عبر رسالة إلكترونية مفخَّخة، وتفيد Microsoft بأنها مستغَلّة فعليا.",
+"prod_ar": "Exchange Server Subscription Edition RTM (وكذلك Exchange 2016 و2019 خارج الدعم)",
+"ext_ar": "مستغَلّة فعليا حسب Microsoft ‏(CERT-FR، 7 دجنبر 2026).",
+"fixt_ar": "لا يوجد تصحيح إلى حدود الآن، وتعلن Microsoft عن نشره قريبا.",
+"mit_ar": "تحققوا بواسطة سكريبت HealthChecker من أن خدمة التخفيف الاستعجالي لـ Exchange ‏(EEMS) مفعّلة، وطبّقوا الإجراء اليدوي على الخوادم غير المتصلة.",
+"st_ar": "الإصدار الأول يوم 7 دجنبر 2026"
 },
 {
 "id": "KEV:CVE-2026-139934",
@@ -437,7 +526,10 @@
 "pu": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
 "r": "Des requêtes forgées, sans authentification, permettent des opérations d'administration sur les instances APIM Classic, y compris la gestion des secrets.",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-863"
+]
 },
 {
 "id": "KEV:CVE-2026-80325",
@@ -463,7 +555,10 @@
 "pu": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
 "r": "Un utilisateur authentifié peut exécuter des scripts arbitraires sur le serveur IDM via la validation des objets de stratégie et prendre le contrôle de l'application.",
 "cvss": "9,3 (CVSS 4.0)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-732"
+]
 },
 {
 "id": "KEV:CVE-2026-80326",
@@ -489,7 +584,10 @@
 "pu": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
 "r": "Un utilisateur peu privilégié peut contourner les contrôles d'accès par champ en copiant des objets gérés et obtenir des privilèges élevés.",
 "cvss": "9,3 (CVSS 4.0)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-281"
+]
 },
 {
 "id": "KEV:CVE-2026-87887",
@@ -515,7 +613,10 @@
 "pu": "https://security-advisory.acronis.com/advisories/SEC-12645",
 "r": "Une erreur d'autorisation dans le module Acronis Backup pour cPanel & WHM et l'extension Plesk expose des informations sensibles.",
 "cvss": "7,5 (CVSS 3.0)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-863"
+]
 },
 {
 "t": "CERTFR-2026-ALE-018 - Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance",
@@ -546,7 +647,14 @@
 "ext_en": "Actively exploited according to Mitel (update of 3 December 2026).",
 "fixt_en": "No patch yet: expected for MiCollab 10.3.x and MiVoice Business SVI.",
 "mit_en": "Restrict access to the Audio, Web and Video Conferencing component, apply Mitel hardening KB000129466 and block IP 204.76.203.204.",
-"st_en": "Updated on 3 December 2026"
+"st_en": "Updated on 3 December 2026",
+"t_ar": "CERTFR-2026-ALE-018 - ثغرات متعددة في Mitel MiCollab وMiVoice Business Solution Virtual Instance",
+"r_ar": "ثغرات حرجة دون معرّف CVE مستغَلّة فعليا، وحُيّن التنبيه يوم 3 دجنبر.",
+"prod_ar": "MiCollab 10.3.0.18 وما قبلها، وMiVoice Business Solution Virtual Instance R2.1.0.9-2 وما قبلها",
+"ext_ar": "مستغَلّة فعليا حسب Mitel (تحيين 3 دجنبر 2026).",
+"fixt_ar": "لا يوجد تصحيح بعد، والنشر مرتقب لـ MiCollab 10.3.x وMiVoice Business SVI.",
+"mit_ar": "حصر الولوج إلى مكوّن Audio, Web and Video Conferencing، وتطبيق التقوية Mitel KB000129466، وحظر عنوان IP ‏204.76.203.204.",
+"st_ar": "تحيين يوم 3 دجنبر 2026"
 },
 {
 "id": "KEV:CVE-2026-125160",
@@ -572,7 +680,10 @@
 "pu": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029",
 "r": "Un attaquant non authentifié peut découvrir les chemins de stockage et l'URL publique de fichiers téléversés, ce qui peut mener à du XSS selon la configuration.",
 "cvss": "6,3 (CVSS 4.0)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-209"
+]
 },
 {
 "id": "KEV:CVE-2026-61500",
@@ -598,7 +709,10 @@
 "pu": "https://github.com/rejetto/hfs/releases/tag/v3.2.1",
 "r": "Un générateur aléatoire faible permet de retrouver la clé de signature des cookies, de forger une session administrateur puis d'exécuter du code ; corrigé en version 3.2.1.",
 "cvss": "9,3 (CVSS 4.0)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-338"
+]
 },
 {
 "id": "KEV:CVE-2026-120705",
@@ -624,7 +738,12 @@
 "pu": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html",
 "r": "Sans authentification, un paramètre ID forgé permet de lire des fichiers locaux ou de faire appeler des URL ; en chaîne avec d'autres failles, elle mène à l'exécution de code à distance.",
 "cvss": "8,6 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-91",
+"CWE-611",
+"CWE-918"
+]
 },
 {
 "id": "KEV:CVE-2026-129243",
@@ -650,7 +769,10 @@
 "pu": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html",
 "r": "Sans authentification, une requête au paramètre de service préfixé contourne les vérifications de rôle ; utilisée en chaîne pour exécuter du code à distance.",
 "cvss": "8,8 (CVSS 4.0)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-863"
+]
 },
 {
 "id": "KEV:CVE-2026-136716",
@@ -676,7 +798,10 @@
 "pu": "https://www.drupal.org/sa-core-2026-019",
 "r": "Un attaquant non authentifié peut prendre le contrôle d'un site via l'installeur Drupal exposé lorsque l'installation est incomplète ou dans un état inhabituel.",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-754"
+]
 },
 {
 "id": "KEV:CVE-2026-103406",
@@ -702,7 +827,10 @@
 "pu": "https://supportportal.juniper.net/s/article/2026-10-On-Demand-Security-Bulletin-Session-Smart-Router-and-Session-Smart-Conductor-Multiple-internally-discovered-vulnerabilities-resolved",
 "r": "Un identifiant de minion Salt forgé permet à un attaquant distant d'exécuter des commandes en root.",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-78"
+]
 },
 {
 "id": "KEV:CVE-2026-133469",
@@ -728,7 +856,11 @@
 "pu": "https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062/",
 "r": "Un jeton d'authentification contenant un objet JSON vide permet, sans authentification, d'agir avec les droits d'administrateur.",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-287",
+"CWE-1287"
+]
 },
 {
 "id": "KEV:CVE-2025-41450",
@@ -754,7 +886,10 @@
 "pu": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2025-03-01",
 "r": "Un attaquant peut générer un rapport web exposant adresses IP internes, noms d'utilisateur et noms de magasins.",
 "cvss": "8,2 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-305"
+]
 },
 {
 "id": "KEV:CVE-2023-25914",
@@ -780,7 +915,10 @@
 "pu": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2023-08-01",
 "r": "L'interface XML permet de lire des fichiers système du contrôleur.",
 "cvss": "8,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-22"
+]
 },
 {
 "id": "KEV:CVE-2023-25915",
@@ -806,7 +944,10 @@
 "pu": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2023-08-01",
 "r": "Une validation d'entrée insuffisante permet à un attaquant distant d'exécuter des commandes sur le système.",
 "cvss": "9,9 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-20"
+]
 },
 {
 "id": "KEV:CVE-2026-133324",
@@ -832,7 +973,10 @@
 "pu": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
 "r": "Le composant de conférence audio, web et vidéo permet à un attaquant non authentifié de contourner l'authentification.",
 "cvss": "5,3 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-636"
+]
 },
 {
 "id": "KEV:CVE-2026-133275",
@@ -858,7 +1002,10 @@
 "pu": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
 "r": "Une vérification insuffisante du type de fichier permet à un attaquant non authentifié de téléverser des fichiers arbitraires.",
 "cvss": "5,3 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-434"
+]
 },
 {
 "id": "KEV:CVE-2026-133311",
@@ -884,7 +1031,10 @@
 "pu": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
 "r": "Un identifiant aléatoire prévisible permet d'accéder à des informations sensibles sans authentification.",
 "cvss": "5,9 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-1390"
+]
 },
 {
 "id": "KEV:CVE-2026-133303",
@@ -910,7 +1060,10 @@
 "pu": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
 "r": "Un contenu malveillant préparé permet à un attaquant non authentifié d'exécuter des commandes.",
 "cvss": "9 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-91"
+]
 },
 {
 "id": "KEV:CVE-2026-133323",
@@ -936,7 +1089,10 @@
 "pu": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
 "r": "Un attaquant non authentifié peut exécuter des commandes système arbitraires.",
 "cvss": "10 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-78"
+]
 },
 {
 "id": "KEV:CVE-2026-132224",
@@ -962,7 +1118,10 @@
 "pu": "https://pages.optimizely.com/rs/947-RKE-048/images/Security%20Incident%20Report%20-%20Optimizely%20Web%20Experimentation%20-%20Nov%2017%202026.pdf",
 "r": "Une faille du parcours d'inscription permettait de modifier le JavaScript des projets, diffusé ensuite aux visiteurs des sites clients.",
 "cvss": "7,1 (CVSS 4.0)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-642"
+]
 },
 {
 "id": "KEV:CVE-2026-131914",
@@ -988,7 +1147,10 @@
 "pu": "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0048.md",
 "r": "Un attaquant non authentifié peut exécuter du code par injection d'objets ; le produit peut être en fin de vie.",
 "cvss": "9,3 (CVSS 4.0)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-502"
+]
 },
 {
 "id": "KEV:CVE-2026-132165",
@@ -1014,7 +1176,10 @@
 "pu": "https://www.drupal.org/sa-core-2026-017",
 "r": "Dans certaines conditions, un attaquant non authentifié peut réinstaller Drupal, prendre le contrôle du site ou exécuter du code.",
 "cvss": "8,1 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-636"
+]
 },
 {
 "id": "KEV:CVE-2026-133968",
@@ -1040,7 +1205,10 @@
 "pu": "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94",
 "r": "Une traversée de répertoires permet à un attaquant non authentifié d'écrire des fichiers hors du dossier prévu, jusqu'à l'exécution de code.",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-24"
+]
 },
 {
 "id": "KEV:CVE-2026-134624",
@@ -1066,7 +1234,10 @@
 "pu": "https://me.n-able.com/s/security-advisory/aArVy0000002mrlKAA",
 "r": "Un utilisateur API authentifié peut sonder et contacter des hôtes et ports internes via la vérification de connexion LDAP.",
 "cvss": "9,3 (CVSS 4.0)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-918"
+]
 },
 {
 "id": "KEV:CVE-2026-129448",
@@ -1092,7 +1263,10 @@
 "pu": "https://lists.apache.org/thread/cc0jck13nb9vvcmzxzwotr6n16mx28z9",
 "r": "Le point d'accès XML-RPC désérialise des données avant authentification : un attaquant non authentifié peut exécuter du code.",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-502"
+]
 },
 {
 "id": "KEV:CVE-2026-123890",
@@ -1118,7 +1292,10 @@
 "pu": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39495",
 "r": "Un attaquant ayant un accès réseau à vCenter peut contourner l'authentification du service d'annuaire VMware et accéder au système.",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-288"
+]
 },
 {
 "id": "KEV:CVE-2025-42884",
@@ -1144,7 +1321,10 @@
 "pu": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/bulletin-2025.html",
 "r": "Un attaquant non authentifié peut lire ou modifier des informations du serveur via des propriétés JNDI injectées.",
 "cvss": "6,5 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-943"
+]
 },
 {
 "id": "KEV:CVE-2026-76466",
@@ -1170,7 +1350,10 @@
 "pu": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t",
 "r": "Sur un équipement en cluster, un attaquant distant peut exécuter des commandes en root via le service de base de données.",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-798"
+]
 },
 {
 "id": "KEV:CVE-2024-10441",
@@ -1196,7 +1379,10 @@
 "pu": "https://www.synology.com/zh-tw/security/advisory/Synology_SA_24_20",
 "r": "Une faille du démon de plugins système permet à un attaquant distant d'exécuter du code ; elle est utilisée par des rançongiciels.",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-116"
+]
 },
 {
 "id": "KEV:CVE-2026-40217",
@@ -1222,7 +1408,10 @@
 "pu": "https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p",
 "r": "Le point d'accès /guardrails/test_custom_code permet à un attaquant distant d'exécuter du code arbitraire.",
 "cvss": "8,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-420"
+]
 },
 {
 "id": "KEV:CVE-2026-90817",
@@ -1248,7 +1437,11 @@
 "pu": "https://projectredcap.org/resources/community",
 "r": "Un attaquant non authentifié connaissant un lien d'enquête publique peut exécuter du code sur le serveur.",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-73",
+"CWE-94"
+]
 },
 {
 "id": "KEV:CVE-2026-90436",
@@ -1274,7 +1467,10 @@
 "pu": "https://lists.apache.org/thread/8slf0j9gz35z56t0glt5h0ncwlbn4bdz",
 "r": "Un message SOAP forgé fait charger une classe choisie par l'attaquant ; le produit peut être en fin de vie.",
 "cvss": "9,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-470"
+]
 },
 {
 "t": "CERTFR-2026-ALE-017 - Multiples vulnérabilités dans F5 NGINX",
@@ -1302,7 +1498,14 @@
 "ext_en": "Public proof of concept for CVE-2026-123007; no active exploitation reported.",
 "fixt_en": "Yes: NGINX 1.31.9 / 1.30.7, NGINX Plus 3.7.3.0.1 / 37.0.8.1 (F5 K000163926, K000163928).",
 "mit_en": "Until patched, turn off HTTP/2 (directive \"http2 off;\").",
-"st_en": "Alert closed"
+"st_en": "Alert closed",
+"t_ar": "CERTFR-2026-ALE-017 - ثغرات متعددة في F5 NGINX",
+"r_ar": "تتيح الثغرتان CVE-2026-123633 وCVE-2026-123007 تنفيذ شيفرة عن بعد دون مصادقة عبر HTTP/2.",
+"prod_ar": "NGINX Open Source قبل 1.30.7، و1.31.x قبل 1.31.9، وNGINX Plus من 3.1 إلى 3.2 قبل 3.7.3.0.1، و3.7.x قبل 37.0.8.1",
+"ext_ar": "دليل مفهوم منشور للثغرة CVE-2026-123007، ولم يُبلَّغ عن استغلال فعلي.",
+"fixt_ar": "نعم: NGINX 1.31.9 / 1.30.7، وNGINX Plus 3.7.3.0.1 / 37.0.8.1 ‏(F5 K000163926 وK000163928).",
+"mit_ar": "في انتظار التصحيح، عطّلوا HTTP/2 (التوجيه «http2 off;»).",
+"st_ar": "تنبيه مغلق"
 },
 {
 "t": "CERTFR-2026-ALE-016 - Vulnérabilité dans Oracle Java SE",
@@ -1329,7 +1532,14 @@
 "ext_en": "Not specified by CERT-FR.",
 "fixt_en": "Yes: Oracle security bulletin of 17 November 2026.",
 "mit_en": "Apply the patch; until then, start the JVM with -XX:-UseBASE64Intrinsics or -XX:UseAVX=2.",
-"st_en": "Alert closed"
+"st_en": "Alert closed",
+"t_ar": "CERTFR-2026-ALE-016 - ثغرة في Oracle Java SE",
+"r_ar": "قد تتيح ثغرة java4shell ‏(CVE-2026-114938) في مفكّك Base64 لـ OpenJDK تنفيذ شيفرة عشوائية.",
+"prod_ar": "Oracle Java SE 8u511 و17.0.21 و21.0.13 و25.0.5 و27.0.1، وGraalVM for JDK 17 و21، وGraalVM EE 21.3.20",
+"ext_ar": "لم يحددها CERT-FR.",
+"fixt_ar": "نعم: النشرة الأمنية لـ Oracle بتاريخ 17 نونبر 2026.",
+"mit_ar": "تطبيق التصحيح، وفي انتظار ذلك تشغيل JVM بالخيار ‎-XX:-UseBASE64Intrinsics أو ‎-XX:UseAVX=2.",
+"st_ar": "تنبيه مغلق"
 },
 {
 "id": "KEV:CVE-2026-115731",
@@ -1355,7 +1565,11 @@
 "pu": "https://portal.perforce.com/s/cve/a91Qi000003IaHpIAK/report-deserialization-code-execution",
 "r": "Un agent disposant d'un certificat signé peut exécuter du code via un rapport forgé ; sans attaque préalable si l'autorité signe automatiquement.",
 "cvss": "9,4 (CVSS 4.0)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-502",
+"CWE-94"
+]
 },
 {
 "src": "Centre canadien pour la cybersécurité",
@@ -1375,7 +1589,11 @@
 "t_en": "Critical vulnerability affecting Oracle Java (AL26-029)",
 "r_en": "The Canadian Centre for Cyber Security published an alert on a critical Oracle Java vulnerability; Palo Alto Networks gives it a score of 9.2 in its impact analysis.",
 "prod_en": "Oracle Java",
-"mit_en": "Inventory your Java environments and apply Oracle's update."
+"mit_en": "Inventory your Java environments and apply Oracle's update.",
+"t_ar": "ثغرة حرجة تمسّ Oracle Java ‏(AL26-029)",
+"r_ar": "نشر المركز الكندي للأمن السيبراني تنبيها بشأن ثغرة حرجة في Oracle Java، وتمنحها Palo Alto Networks درجة 9,2 في تحليلها للأثر.",
+"prod_ar": "Oracle Java",
+"mit_ar": "جرد بيئات Java وتطبيق تحديث Oracle."
 },
 {
 "src": "Fortinet",
@@ -1402,7 +1620,14 @@
 "ext_en": "No known exploitation according to Fortinet.",
 "fixt_en": "FortiOS 8.0.1, 7.6.8, 7.4.13, 7.2.14 or later.",
 "mit_en": "Update FortiOS; until then, turn on HA authentication and encryption and isolate the HA link.",
-"st_en": "Updated on 16 November 2026"
+"st_en": "Updated on 16 November 2026",
+"t_ar": "FortiOS: تنفيذ أوامر دون مصادقة عبر خاصية التوفر العالي (FG-IR-26-273)",
+"r_ar": "يمكن لمهاجم موجود في مقطع الشبكة الخاص بالتوفر العالي (HA) تنفيذ أوامر دون مصادقة على FortiOS.",
+"prod_ar": "FortiOS 8.0.0، ومن 7.6.0 إلى 7.6.7، ومن 7.4.0 إلى 7.4.12، ومن 7.2.0 إلى 7.2.13",
+"ext_ar": "لا يوجد استغلال معروف حسب Fortinet.",
+"fixt_ar": "FortiOS 8.0.1 أو 7.6.8 أو 7.4.13 أو 7.2.14 أو ما بعدها.",
+"mit_ar": "تحديث FortiOS، وفي انتظار ذلك تفعيل المصادقة والتشفير في HA وعزل رابط HA.",
+"st_ar": "تحيين يوم 16 نونبر 2026"
 },
 {
 "id": "KEV:CVE-2026-114713",
@@ -1428,7 +1653,10 @@
 "pu": "https://forums.unrealircd.org/viewtopic.php?t=9487",
 "r": "Sur un réseau d'au moins deux serveurs liés, un utilisateur peut injecter des commandes exécutées avec l'autorité d'un serveur.",
 "cvss": "8,6 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-140"
+]
 },
 {
 "id": "KEV:CVE-2026-123039",
@@ -1454,7 +1682,11 @@
 "pu": "https://support.checkpoint.com/results/sk/sk1000362",
 "r": "Un utilisateur local authentifié peut faire exécuter des commandes en root via le socket du démon DynamicCLI.",
 "cvss": "7,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-732",
+"CWE-862"
+]
 },
 {
 "src": "Fortinet",
@@ -1481,7 +1713,14 @@
 "ext_en": "No known exploitation according to Fortinet.",
 "fixt_en": "FortiOS 8.0.2, 7.6.8, 7.4.13, 7.2.14 or later; FortiSASE 26.3.2.",
 "mit_en": "Update FortiOS; an IPS virtual patch (FG-VD-62507.0day) is available in the meantime.",
-"st_en": "Updated on 13 November 2026"
+"st_en": "Updated on 13 November 2026",
+"t_ar": "FortiOS وFortiSASE: ثغرة حرجة ناتجة عن اقتطاع رقمي (FG-IR-26-268)",
+"r_ar": "تصنّف Fortinet خطأ الاقتطاع الرقمي هذا على أنه حرج (CVSS 9,6) في FortiOS وFortiSASE.",
+"prod_ar": "FortiOS من 8.0.0 إلى 8.0.1، ومن 7.6.0 إلى 7.6.7، ومن 7.4.0 إلى 7.4.12، ومن 7.2.0 إلى 7.2.13، وFortiSASE من 25.1 إلى 26.3.1",
+"ext_ar": "لا يوجد استغلال معروف حسب Fortinet.",
+"fixt_ar": "FortiOS 8.0.2 أو 7.6.8 أو 7.4.13 أو 7.2.14 أو ما بعدها، وFortiSASE 26.3.2.",
+"mit_ar": "تحديث FortiOS، وتتوفر رقعة افتراضية IPS ‏(FG-VD-62507.0day) في انتظار ذلك.",
+"st_ar": "تحيين يوم 13 نونبر 2026"
 },
 {
 "id": "KEV:CVE-2026-124194",
@@ -1507,7 +1746,10 @@
 "pu": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-124194",
 "r": "Une action potentiellement dangereuse sans interaction de l'utilisateur permet une usurpation à distance.",
 "cvss": "6,5 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-356"
+]
 },
 {
 "id": "KEV:CVE-2026-111793",
@@ -1533,7 +1775,10 @@
 "pu": "https://github.com/GISOpenwave/security-advisories-public/blob/main/CAN-2026-2032674.md",
 "r": "Un utilisateur authentifié peut faire convertir des types de documents non prévus en contournant le webmail.",
 "cvss": "4,3 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-669"
+]
 },
 {
 "id": "KEV:CVE-2026-20320",
@@ -1559,7 +1804,10 @@
 "pu": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-bworks-xxe-uwUd7CEt",
 "r": "Un attaquant distant non authentifié peut lire des informations de configuration sensibles.",
 "cvss": "7,5 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-611"
+]
 },
 {
 "id": "KEV:CVE-2026-111560",
@@ -1585,7 +1833,10 @@
 "pu": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection",
 "r": "Un administrateur peut injecter des commandes exécutées en root ; enchaînée avec CVE-2026-116606, elle devient exploitable sans authentification.",
 "cvss": "8,6 (CVSS 4.0)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-78"
+]
 },
 {
 "id": "KEV:CVE-2026-116606",
@@ -1611,7 +1862,10 @@
 "pu": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection",
 "r": "Un attaquant non authentifié peut importer une sauvegarde forgée et modifier la configuration globale de l'appliance.",
 "cvss": "9,3 (CVSS 4.0)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-288"
+]
 },
 {
 "id": "KEV:CVE-2026-125350",
@@ -1637,7 +1891,10 @@
 "pu": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html",
 "r": "Une page web piégée peut exécuter du code dans le bac à sable du navigateur ; mettre à jour Chrome, Edge et les navigateurs basés sur Chromium.",
 "cvss": "8,8 (CVSS 3.1)",
-"cvss_src": "cve.org"
+"cvss_src": "cve.org",
+"cwes": [
+"CWE-416"
+]
 },
 {
 "id": "KEV:CVE-2026-102895",
@@ -1768,7 +2025,14 @@
 "ext_en": "None reported; \"trivial to exploit\" if the conditions are met.",
 "fixt_en": "Yes: OpenSSH 10.6p2.",
 "mit_en": "Otherwise, turn off password authentication (or the service), then restart sshd.",
-"st_en": "Alert closed"
+"st_en": "Alert closed",
+"t_ar": "CERTFR-2026-ALE-015 - [تحيين] ثغرة في OpenSSH",
+"r_ar": "CVE-2026-123158: طبّقوا التصحيح أو عدّلوا الإعدادات.",
+"prod_ar": "OpenSSH قبل 10.6p2، على Linux مع musl، المترجَم دون PAM أو مع تعطيل PAM",
+"ext_ar": "لم يُبلَّغ عنها، وهي «سهلة الاستغلال» إذا توفرت الشروط.",
+"fixt_ar": "نعم: OpenSSH 10.6p2.",
+"mit_ar": "وإلا فعطّلوا المصادقة بكلمة المرور (أو الخدمة)، ثم أعيدوا تشغيل sshd.",
+"st_ar": "تنبيه مغلق"
 }
 ],
 "cvecache": {
