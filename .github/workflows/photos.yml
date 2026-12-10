@@ -1,0 +1,40 @@
+name: photos
+# Après chaque édition (push sur main qui touche site/), héberge les photos des
+# articles avec le site, réduites en WebP (tools/photos/localize.py), puis publie.
+# Le commit fait avec GITHUB_TOKEN ne relance pas ce workflow.
+on:
+  push:
+    branches: [main]
+    paths: ["site/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: photos
+  cancel-in-progress: false
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet "pillow>=10"
+      - run: python3 tools/photos/localize.py site
+      - name: Publier
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site
+          if git diff --cached --quiet; then echo "Rien à changer"; exit 0; fi
+          git commit -q -m "Photos hébergées et allégées (automatique)"
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            # une nouvelle édition vient d'arriver : elle relancera ce workflow
+            git fetch origin main
+            if [ "$(git rev-list --count HEAD..origin/main)" != "0" ]; then echo "Nouvelle édition publiée entre-temps, abandon"; exit 0; fi
+            sleep 5
+          done
+          exit 1
