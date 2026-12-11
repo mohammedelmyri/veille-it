@@ -262,6 +262,46 @@ main.band:has(.ab-hero)::after{right:0;background-image:url("../img/apropos-fond
 @media(min-width:1560px){.wrap{max-width:1440px}.nav .wrap{max-width:calc(1440px + 10vw)}.lat .grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(min-width:2100px){.wrap{max-width:1600px}.nav .wrap{max-width:calc(1600px + 10vw)}}
 
+/* À propos : en-tête d'après la maquette (pastille, titre, mission, portrait devant le drapeau, carte du Maroc, mosquée Hassan II, bandeau de 5 thèmes) */
+.ab2{--g:light-dark(#11803f,#3fbf73);--gd:light-dark(#0c6a33,#2fa862);--t:light-dark(#0e1f2b,#f2f5f7);position:relative;overflow:hidden;margin:4px calc(50% - min(720px,50vw - max(5vw,16px))) 8px;border-radius:20px;color:var(--t);background:light-dark(linear-gradient(100deg,#fff 0,#fbfcfd 42%,#e9f0f5 100%),linear-gradient(100deg,#15222a 0,#17262f 45%,#1c2f3a 100%));border:1px solid var(--rule);box-shadow:0 18px 40px -26px rgba(16,25,30,.45)}
+.ab2-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:clamp(470px,calc(100vh - 250px),720px)}
+.ab2-txt{align-self:center}
+main.band:has(.ab2)+.nxt{display:none}
+.ab2-txt{position:relative;z-index:3;padding:46px 8px 44px clamp(28px,5vw,72px)}
+.ab2-pill{display:inline-block;margin:0 0 14px;padding:5px 16px;border-radius:999px;background:var(--g);color:#fff;font:600 14px/1.3 Inter,sans-serif}
+.page .ab2 h1{margin:0;font:700 clamp(34px,4.6vw,68px)/1.06 Inter,system-ui,sans-serif;letter-spacing:-.02em;color:var(--t)}
+.ab2 h1 em{font-style:normal;color:var(--g)}
+.ab2 h1 .u{position:relative;display:inline-block}
+.ab2 h1 .u::after{content:"";position:absolute;inset-inline-start:2px;bottom:-.16em;width:62%;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--g),transparent)}
+.ab2-lead,.ab2-mis{margin:24px 0 0;font-size:clamp(16px,1.25vw,18.5px);line-height:1.6;max-width:36em}
+.ab2-mis{margin-top:12px}
+.ab2-mis strong{color:var(--g);font-weight:700}
+.ab2-btn{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:13px 24px;border-radius:999px;background:var(--g);color:#fff;font-weight:600;text-decoration:none;box-shadow:0 8px 18px -10px var(--g);transition:background .2s,transform .2s}
+.ab2-btn:hover{background:var(--gd);transform:translateY(-1px)}
+.ab2-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+html[dir=rtl] .ab2-btn svg{transform:scaleX(-1)}
+.ab2-vis{position:relative;min-height:340px}
+.ab2-vis>*{position:absolute;display:block;max-width:none}
+.ab2-map{inset-inline-start:-20%;top:4%;width:56%;height:auto;opacity:.5}
+.ab2-flag{top:0;bottom:0;inset-inline-end:0;width:64%;height:100%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%);mask-image:linear-gradient(90deg,transparent 0,#000 38%)}
+html[dir=rtl] .ab2-flag{-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 38%);mask-image:linear-gradient(270deg,transparent 0,#000 38%)}
+.ab2-mosq{inset-inline-start:-14%;bottom:0;width:56%;height:auto;mix-blend-mode:multiply;-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 16%),linear-gradient(90deg,transparent 0,#000 22%);-webkit-mask-composite:source-in;mask-image:linear-gradient(0deg,transparent 0,#000 16%),linear-gradient(90deg,transparent 0,#000 22%);mask-composite:intersect}
+.ab2-me{bottom:0;inset-inline-end:4%;height:92%;width:auto;filter:drop-shadow(0 10px 24px rgba(16,25,30,.25))}
+.ab2-shield{inset-inline-end:3%;bottom:8%;width:23%;height:auto;filter:drop-shadow(0 0 10px rgba(80,200,255,.75)) drop-shadow(0 0 22px rgba(30,120,255,.45))}
+.ab2-pts{position:relative;z-index:3;display:grid;grid-template-columns:repeat(5,auto) minmax(220px,1.3fr);align-items:center;margin:0;padding:18px 28px;list-style:none;background:light-dark(rgba(255,255,255,.94),rgba(24,38,46,.95));border-top:1px solid var(--rule)}
+.ab2-pts li{display:flex;align-items:center;gap:12px;padding:4px 18px;font-size:14.5px;line-height:1.3;border-inline-start:1px solid var(--rule)}
+.ab2-pts li:first-child{border-inline-start:0;padding-inline-start:0}
+.ab2-pts svg{flex:none;width:32px;height:32px;fill:none;stroke:var(--g);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ab2-pts svg [fill="currentColor"]{fill:var(--g)}
+.ab2 .ab2-slo{justify-content:center;text-align:center}
+.ab2-slo p{position:relative;margin:0;padding-bottom:12px;font-style:italic;font-size:15px;line-height:1.35}
+.ab2-slo b{font-weight:700}
+.ab2-slo p::after{content:"";position:absolute;left:18%;right:18%;bottom:0;height:5px;border-radius:50%;background:linear-gradient(90deg,transparent,var(--g) 30%,var(--g) 70%,transparent);transform:rotate(-1.5deg)}
+@media(max-width:1180px){.ab2-pts{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:14px}.ab2 .ab2-slo{grid-column:1/-1;border-inline-start:0;padding-top:12px;border-top:1px solid var(--rule)}.ab2-pts li{padding:4px 12px}}
+@media(max-width:900px){.ab2-main{grid-template-columns:minmax(0,1fr)}.ab2-txt{padding:30px 22px 6px}.ab2-vis{height:380px;min-height:0}.ab2-flag{width:70%}.ab2-map{inset-inline-start:2%;width:46%}.ab2-mosq{width:46%;inset-inline-start:0}.ab2-me{inset-inline-end:10%;height:96%}}
+@media(max-width:640px){.ab2{margin-inline:-6px;margin-top:0;border-radius:16px}.ab2-vis{height:300px}.ab2-pts{grid-template-columns:repeat(2,minmax(0,1fr));padding:16px}.ab2-pts li{border-inline-start:0;padding:4px 6px}.ab2-pts li:first-child{padding-inline-start:6px}.ab2 .ab2-slo{grid-column:1/-1}.ab2-lead,.ab2-mis{font-size:16px}.ab2-me{inset-inline-end:4%}.ab2-shield{width:26%}}
+html[dir=rtl] .ab2-mosq{-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 16%),linear-gradient(270deg,transparent 0,#000 22%);mask-image:linear-gradient(0deg,transparent 0,#000 16%),linear-gradient(270deg,transparent 0,#000 22%)}
+
 /* bandeaux photo (générés) */
 html[lang=fr] .ph-essentiel,html[lang=fr] .ph-maroc,html[lang=fr] .ph-cyber,html[lang=fr] .ph-ia,html[lang=fr] .ph-cloud,html[lang=fr] .ph-business,html[lang=fr] .ph-tech,html[lang=fr] .ph-agenda,html[lang=fr] .ph-alertes{position:relative;background-color:#10191e;background-image:linear-gradient(90deg,rgba(16,25,30,.94) 0,rgba(16,25,30,.72) 48%,rgba(16,25,30,.28) 100%),linear-gradient(0deg,rgba(16,25,30,.6),rgba(16,25,30,0) 55%),var(--ph);background-size:auto,auto,cover;background-position:0 0,0 0,var(--pp,50% 50%);background-repeat:no-repeat;border-bottom:0;padding-bottom:calc(clamp(26px,3.6vw,44px) + 12px)!important}
 html[lang=fr] .ph-essentiel::before,html[lang=fr] .ph-maroc::before,html[lang=fr] .ph-cyber::before,html[lang=fr] .ph-ia::before,html[lang=fr] .ph-cloud::before,html[lang=fr] .ph-business::before,html[lang=fr] .ph-tech::before,html[lang=fr] .ph-agenda::before,html[lang=fr] .ph-alertes::before{position:absolute;right:14px;bottom:10px;font:11px/1.3 Inter,sans-serif;color:#dfe5e8;opacity:.8;text-shadow:0 1px 4px rgba(0,0,0,.8);max-width:46%;text-align:right;pointer-events:none}
