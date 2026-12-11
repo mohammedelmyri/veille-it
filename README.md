@@ -2,7 +2,7 @@
 
 Revue de presse IT quotidienne pensée pour les responsables des systèmes d'information (RSI), les équipes infrastructure et les équipes sécurité : l'essentiel de l'actualité cybersécurité, IA, cloud et marché IT, triée par thème et lisible en cinq minutes.
 
-**Édition du jour : [jeudi 10 décembre 2026](2026/12/2026-12-10.md)** · 189 articles de 16 sources · 8 alertes CERT-FR
+**Édition du jour : [vendredi 11 décembre 2026](2026/12/2026-12-11.md)** · 182 articles de 16 sources · 8 alertes CERT-FR
 
 ## Pourquoi cette veille
 
@@ -10,7 +10,7 @@ Suivre une dizaine de sites chaque matin prend du temps, et les informations imp
 
 ## La méthode
 
-1. **Collecte** : chaque jour à 6h00 (heure de Casablanca), les flux RSS et pages d'actualité des sources ci-dessous sont relevés. Seuls les articles des 3 derniers jours sont conservés, et les contenus sponsorisés sont écartés.
+1. **Collecte** : trois fois par jour, à 5h00, 13h00 et 18h00 (heure de Casablanca), les flux RSS et pages d'actualité des sources ci-dessous sont relevés. Seuls les articles des 3 derniers jours sont conservés, et les contenus sponsorisés sont écartés.
 2. **Résumé** : chaque article reçoit un résumé de une à deux phrases en français. Le lien pointe toujours vers l'article original, qui fait foi.
 3. **Classement** : chaque article est rangé dans une rubrique unique.
 4. **Publication** : l'édition du jour est publiée dans ce dépôt, un fichier Markdown par jour.
@@ -19,11 +19,11 @@ Suivre une dizaine de sites chaque matin prend du temps, et les informations imp
 
 | Rubrique | Contenu | Aujourd'hui |
 |---|---|---|
-| Cybersécurité | failles, attaques, fuites de données, identité | 73 |
+| Cybersécurité | failles, attaques, fuites de données, identité | 68 |
 | IA et données | modèles, agents, usages de l'IA en entreprise | 41 |
 | Cloud et infrastructure | cloud, datacenters, matériel, systèmes, réseaux | 15 |
 | Business et marché | levées de fonds, rachats, marché, régulation | 25 |
-| Produits et tech | logiciels, produits, grand public | 21 |
+| Produits et tech | logiciels, produits, grand public | 19 |
 
 ## Les sources
 
@@ -38,6 +38,7 @@ Chaque édition est un fichier Markdown classé par année et par mois : `AAAA/M
 
 ## Éditions précédentes
 
+- [2026-12-11](2026/12/2026-12-11.md)
 - [2026-12-10](2026/12/2026-12-10.md)
 - [2026-12-09](2026/12/2026-12-09.md)
 - [2026-12-08](2026/12/2026-12-08.md)
