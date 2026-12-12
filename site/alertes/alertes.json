@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-11T17:44:35Z",
+"generated": "2026-12-12T04:02:21Z",
 "about": "Historique des alertes de sécurité de Veille IT Maroc (45 jours).",
 "entries": [
 {
@@ -161,38 +161,39 @@
 "cvss_src": "cve.org"
 },
 {
-"t": "CERTFR-2026-ALE-020 - [MàJ] Vulnérabilité dans Microsoft .NET",
+"t": "CERTFR-2026-ALE-020 - [MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS",
 "u": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
 "d": "2026-12-09",
-"r": "La faille NemesIIS permet à un attaquant non authentifié d'exécuter du code à distance sur un serveur Windows exécutant ASP.NET ; la mise à jour du 10 décembre indique qu'elle est désormais activement exploitée.",
+"r": "La faille NemesIIS (.NET) et la faille CVE-2026-105519 d'IIS permettent à un attaquant non authentifié d'exécuter du code à distance ou de contourner des restrictions d'accès ; la mise à jour du 11 décembre ajoute la seconde, elle aussi activement exploitée.",
 "cve": [
-"CVE-2026-142748"
+"CVE-2026-142748",
+"CVE-2026-105519"
 ],
-"prod": ".NET Framework 3.5 et branches 4.6.2 à 4.8.1 (serveurs Windows exécutant ASP.NET)",
+"prod": ".NET Framework 3.5 et 4.6.2 à 4.8.1 ; Windows 10 (1607, 1809, 21H2, 22H2), Windows 11 (24H2, 25H2, 26H1, 26H2), Windows Server 2016, 2019, 2022 et 2025, y compris Server Core",
 "ex": "active",
-"ext": "Exploitation active signalée par le CERT-FR dans sa mise à jour du 10 décembre 2026, après des preuves de concept publiques.",
+"ext": "Exploitation active des deux CVE signalée par le CERT-FR (mises à jour des 10 et 11 décembre 2026) ; avis hors bande de Microsoft pour CVE-2026-105519 ; preuves de concept publiques.",
 "fix": "oui",
-"fixt": "Correctifs publiés par Microsoft le 8 décembre 2026 (voir le bulletin de l'éditeur).",
-"mit": "Appliquer les correctifs .NET Framework ; à défaut, ajouter dans web.config AppContextSwitchOverrides avec Switch.System.IO.UseLegacyPathHandling=false.",
-"st": "Mise à jour le 10 décembre 2026",
-"t_en": "CERTFR-2026-ALE-020 - [Update] Vulnerability in Microsoft .NET",
-"r_en": "The NemesIIS flaw lets an unauthenticated attacker execute code remotely on a Windows server running ASP.NET; the 10 December update states that it is now being actively exploited.",
-"prod_en": ".NET Framework 3.5 and branches 4.6.2 to 4.8.1 (Windows servers running ASP.NET)",
-"ext_en": "Active exploitation reported by CERT-FR in its 10 December 2026 update, following public proofs of concept.",
-"fixt_en": "Patches released by Microsoft on 8 December 2026 (see the vendor bulletin).",
-"mit_en": "Apply the .NET Framework patches; otherwise, add AppContextSwitchOverrides with Switch.System.IO.UseLegacyPathHandling=false in web.config.",
-"st_en": "Updated on 10 December 2026",
+"fixt": "Correctifs Microsoft du 8 décembre 2026 et mise à jour hors bande pour IIS (voir les bulletins de l'éditeur).",
+"mit": "Appliquer les correctifs .NET et Windows ; à défaut, ajouter dans web.config AppContextSwitchOverrides avec Switch.System.IO.UseLegacyPathHandling=false, et renouveler les clés machines ASP.NET au moindre doute.",
+"st": "Mise à jour le 11 décembre 2026",
+"t_en": "CERTFR-2026-ALE-020 - [Update] Multiple vulnerabilities in Microsoft .NET and Windows IIS",
+"r_en": "The NemesIIS flaw (.NET) and IIS flaw CVE-2026-105519 let an unauthenticated attacker execute code remotely or bypass access restrictions; the 11 December update adds the latter, which is also being actively exploited.",
+"prod_en": ".NET Framework 3.5 and 4.6.2 to 4.8.1; Windows 10 (1607, 1809, 21H2, 22H2), Windows 11 (24H2, 25H2, 26H1, 26H2), Windows Server 2016, 2019, 2022 and 2025, including Server Core",
+"ext_en": "Active exploitation of both CVEs reported by CERT-FR (updates of 10 and 11 December 2026); out-of-band Microsoft advisory for CVE-2026-105519; public proofs of concept.",
+"fixt_en": "Microsoft patches of 8 December 2026 and out-of-band update for IIS (see the vendor bulletins).",
+"mit_en": "Apply the .NET and Windows patches; otherwise, add AppContextSwitchOverrides with Switch.System.IO.UseLegacyPathHandling=false in web.config, and renew ASP.NET machine keys at the slightest doubt.",
+"st_en": "Updated on 11 December 2026",
 "src": "CERT-FR",
 "id": "CERTFR-2026-ALE-020",
 "cvss": "9,8 (CVSS 3.1)",
 "cvss_src": "cve.org",
-"t_ar": "CERTFR-2026-ALE-020 - [تحيين] ثغرة في Microsoft ‎.NET",
-"r_ar": "تتيح ثغرة NemesIIS لمهاجم دون مصادقة تنفيذ شيفرة عن بعد على خادم Windows يشغّل ASP.NET، ويفيد تحيين 10 دجنبر بأنها أصبحت تخضع لاستغلال نشط.",
-"prod_ar": "‎.NET Framework 3.5 والفروع من 4.6.2 إلى 4.8.1 (خوادم Windows التي تشغّل ASP.NET)",
-"ext_ar": "استغلال نشط أشار إليه CERT-FR في تحيين 10 دجنبر 2026، بعد نشر أدلة مفهوم للعموم.",
-"fixt_ar": "تصحيحات نشرتها Microsoft يوم 8 دجنبر 2026 (انظر نشرة الشركة).",
-"mit_ar": "تطبيق تصحيحات ‎.NET Framework، وإلا فأضيفوا في web.config الإعداد AppContextSwitchOverrides مع Switch.System.IO.UseLegacyPathHandling=false.",
-"st_ar": "تحيين يوم 10 دجنبر 2026"
+"t_ar": "CERTFR-2026-ALE-020 - [تحيين] ثغرات متعددة في Microsoft ‎.NET وWindows IIS",
+"r_ar": "تتيح ثغرة NemesIIS ‏(.NET) والثغرة CVE-2026-105519 في IIS لمهاجم دون مصادقة تنفيذ شيفرة عن بعد أو تجاوز قيود الولوج، ويضيف تحيين 11 دجنبر الثغرة الثانية التي تخضع بدورها لاستغلال نشط.",
+"prod_ar": "‎.NET Framework 3.5 ومن 4.6.2 إلى 4.8.1؛ Windows 10 ‏(1607، 1809، 21H2، 22H2)، وWindows 11 ‏(24H2، 25H2، 26H1، 26H2)، وWindows Server 2016 و2019 و2022 و2025، بما فيها Server Core",
+"ext_ar": "استغلال نشط للثغرتين أشار إليه CERT-FR (تحيينا 10 و11 دجنبر 2026)، ونشرة استثنائية من Microsoft بخصوص CVE-2026-105519، مع أدلة مفهوم منشورة للعموم.",
+"fixt_ar": "تصحيحات Microsoft بتاريخ 8 دجنبر 2026 وتحديث استثنائي لـ IIS (انظر نشرات الشركة).",
+"mit_ar": "تطبيق تصحيحات ‎.NET وWindows، وإلا فأضيفوا في web.config الإعداد AppContextSwitchOverrides مع Switch.System.IO.UseLegacyPathHandling=false، وجدّدوا مفاتيح الآلة في ASP.NET عند أدنى شك.",
+"st_ar": "تحيين يوم 11 دجنبر 2026"
 },
 {
 "src": "Fortinet",
