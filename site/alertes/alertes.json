@@ -1,7 +1,38 @@
 {
-"generated": "2026-12-12T04:02:21Z",
+"generated": "2026-12-12T12:45:58Z",
 "about": "Historique des alertes de sécurité de Veille IT Maroc (45 jours).",
 "entries": [
+{
+"id": "KEV:CVE-2026-140097",
+"src": "CISA KEV",
+"cve": [
+"CVE-2026-140097"
+],
+"u": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-140097",
+"t": "Vite : injection de code via des identifiants de module forgés",
+"auto": false,
+"en": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+"vname": "Vite Improper Encoding or Escaping of Output Vulnerability",
+"d": "2026-12-11",
+"prod": "Vite",
+"vendor": "Vite",
+"product": "Vite",
+"cwes": [
+"CWE-116"
+],
+"ex": "active",
+"ext": "Exploitation active confirmée par la CISA (ajout au catalogue KEV le 11 décembre 2026).",
+"kev": "2026-12-11",
+"due": "2026-12-14",
+"rw": false,
+"mit": "Appliquer le correctif ou les mesures de l'éditeur sans attendre ; à défaut, retirer le produit d'Internet ou cesser de l'utiliser.",
+"pu": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7",
+"r": "Vite présente une faille d'encodage ou d'échappement incorrect de la sortie qui permet à un attaquant distant non authentifié d'injecter du code via des identifiants de module forgés, pouvant aboutir à l'exécution de code arbitraire.",
+"t_ar": "Vite: حقن شيفرة عبر معرّفات وحدات مصطنعة",
+"r_ar": "تحتوي Vite على ثغرة في ترميز المخرجات أو تهريبها بشكل غير سليم تتيح لمهاجم عن بعد دون مصادقة حقن شيفرة عبر معرّفات وحدات مصطنعة، ما قد يؤدي إلى تنفيذ شيفرة عشوائية.",
+"cvss": "9,1 (CVSS 4.0)",
+"cvss_src": "cve.org"
+},
 {
 "id": "KEV:CVE-2026-136858",
 "src": "CISA KEV",
@@ -2588,6 +2619,11 @@
 "cvss": "8,1 (CVSS 3.1)",
 "ssvc": "active",
 "at": "2026-12-11"
+},
+"CVE-2026-140097": {
+"cvss": "9,1 (CVSS 4.0)",
+"ssvc": "active",
+"at": "2026-12-12"
 }
 }
 }
